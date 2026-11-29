@@ -1,21 +1,17 @@
 import { sampleDrinks, type Drink } from "../data/drinks";
 import { slugify } from "./recipeSlug";
+import { createSlugRegistry } from "./uniqueSlugRegistry";
 
-// First drink wins when two titles produce the same slug.
-const bySlug = new Map<string, Drink>();
-for (const d of sampleDrinks) {
-  const s = slugify(d.title);
-  if (!bySlug.has(s)) bySlug.set(s, d);
-}
+const registry = createSlugRegistry(sampleDrinks, slugify);
 
 export function getDrinkBySlug(slug: string): Drink | undefined {
-  return bySlug.get(slug);
+  return registry.get(slug);
 }
 
-export function drinkPath(drink: Pick<Drink, "title">): string {
-  return `/drink/${slugify(drink.title)}`;
+export function drinkPath(drink: Pick<Drink, "title"> & Partial<Drink>): string {
+  return `/drink/${registry.slugFor(drink)}`;
 }
 
 export function allDrinkSlugs(): string[] {
-  return [...bySlug.keys()];
+  return registry.slugs();
 }

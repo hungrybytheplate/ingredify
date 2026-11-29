@@ -1,5 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { recipePath } from "@/lib/recipeSlug";
+import { drinkPath } from "@/lib/drinkSlug";
+import type { Drink } from "@/data/drinks";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -14,6 +16,7 @@ interface ShareableItem {
   id: string;
   title: string;
   description: string;
+  drinkType?: Drink["drinkType"];
 }
 
 interface ShareRecipeButtonProps {
@@ -28,8 +31,8 @@ export function ShareRecipeButton({ recipe, variant = "ghost", size = "sm", clas
   const [copied, setCopied] = useState(false);
   
   const getShareUrl = () => {
-    const baseUrl = window.location.origin;
-    return `${baseUrl}${recipePath(recipe)}`;
+    const path = recipe.drinkType ? drinkPath(recipe) : recipePath(recipe);
+    return `https://ingredify.org${path}`;
   };
   
   const getShareText = () => {

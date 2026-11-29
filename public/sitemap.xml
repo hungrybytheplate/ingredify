@@ -592,6 +592,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/penne-alla-vodka-penne-alla-vodka</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/chicken-marsala-chicken-marsala</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/beer-battered-fish-and-chips</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -628,6 +638,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/recipe/ultimate-baked-mac-and-cheese</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/mediterranean-quinoa-bowl-mediterranean-quinoa-bowl</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -672,6 +687,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/classic-meatloaf-meatloaf</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/sunday-pot-roast-pot-roast</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/shepherd-s-pie-shepards-pie</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/chicken-pot-pie-chicken-pot-pie</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/mediterranean-quinoa-salad</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -687,7 +722,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/asian-turkey-lettuce-wraps-turkey-lettuce-wraps</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/cauliflower-rice-buddha-bowl</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/moroccan-chicken-tagine-moroccan-tagine</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/shakshuka-shakshuka</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -723,6 +773,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/recipe/braised-short-ribs</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/ultimate-grilled-cheese-grilled-cheese-deluxe</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -773,6 +828,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/recipe/crispy-potato-latkes</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/creamy-overnight-oats-overnight-oats</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1212,6 +1272,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/honey-garlic-chicken-thighs-honey-garlic-chicken-thighs</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/lemon-butter-baked-cod</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1452,12 +1517,32 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/chicken-tikka-masala-chicken-tikka-masala</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/garlic-parmesan-pasta</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ingredify.org/recipe/homemade-caesar-dressing</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/homemade-ranch-dressing-homemade-ranch-dressing</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/classic-balsamic-vinaigrette-balsamic-vinaigrette</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/honey-mustard-dressing-honey-mustard-dressing</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1478,6 +1563,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/recipe/rich-chocolate-buttercream-frosting</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/cream-cheese-frosting-cream-cheese-frosting</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1787,6 +1877,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/classic-tomato-bruschetta-bruschetta</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/roasted-garlic-spread</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1932,6 +2027,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/swedish-meatballs-swedish-meatballs</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/grape-jelly-cocktail-meatballs</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2012,6 +2112,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/shakshuka-shakshuka-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/classic-eggs-benedict</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2047,6 +2152,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/korean-bibimbap-korean-bibimbap</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/moroccan-lamb-tagine</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2057,7 +2167,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/eggplant-parmesan-eggplant-parmesan</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/beef-bourguignon</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/classic-creme-brulee-creme-brulee</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2117,6 +2237,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/asian-turkey-lettuce-wraps-turkey-lettuce-wraps-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/zucchini-noodles-with-pesto-and-cherry-tomatoes</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2153,6 +2278,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/recipe/overnight-chia-pudding</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/tuna-stuffed-avocado-tuna-stuffed-avocado</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2387,6 +2517,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/homemade-teriyaki-sauce-homemade-teriyaki-sauce</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/5-minute-chocolate-mug-cake</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2492,6 +2627,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/recipe/creamy-mac-and-cheese-kid-friendly-mac-cheese</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/recipe/homemade-chicken-nuggets</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2508,6 +2648,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/recipe/cheesy-quesadillas</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/ultimate-grilled-cheese-kid-friendly-grilled-cheese</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2543,6 +2688,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/recipe/pasta-aglio-e-olio</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/hearty-lentil-soup-budget-lentil-soup</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2873,6 +3023,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/recipe/herb-crusted-rack-of-lamb</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/recipe/classic-strawberry-shortcake-strawberry-shortcake-spring</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3672,12 +3827,27 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/mai-tai-mai-tai</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/aperol-spritz</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/tom-collins-tom-collins</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/paloma</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/manhattan-manhattan</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3702,7 +3872,37 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/amaretto-sour-amaretto-sour</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/white-russian-white-russian</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/long-island-iced-tea-long-island</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/caipirinha</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/sidecar-sidecar</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/tequila-sunrise-tequila-sunrise</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/hurricane-hurricane</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4092,6 +4292,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/spicy-moscow-mule-spicy-moscow-mule</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/extra-spicy-bloody-mary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4128,6 +4333,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/lemon-drop-martini</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/french-martini-french-martini</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4372,6 +4582,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/aviation-aviation</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/corpse-reviver-no-2-corpse-reviver-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/penicillin</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4387,12 +4607,27 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/gimlet-gimlet</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/bee-s-knees</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/jungle-bird-jungle-bird</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/naked-and-famous</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/amaretto-sour-amaretto-sour-2</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4467,7 +4702,42 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/black-russian-black-russian</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/mudslide</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/sex-on-the-beach-sex-on-beach</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/long-island-iced-tea-long-island-iced-tea</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/blue-lagoon-blue-lagoon</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/midori-sour-midori-sour</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/painkiller-painkiller</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/zombie-zombie</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4482,7 +4752,32 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/vesper-martini-vesper-martini</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/penicillin-penicillin</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/paper-plane-paper-plane</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/corpse-reviver-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/last-word-last-word</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/aviation-aviation-2</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4492,7 +4787,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/jungle-bird-jungle-bird-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/hibiscus-cooler</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/virgin-paloma-virgin-paloma</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4543,6 +4848,36 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/ashwagandha-moon-milk</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/aviation-aviation-3</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/penicillin-penicillin-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/jungle-bird-jungle-bird-3</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/paper-plane-paper-plane-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/last-word-last-word-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/corpse-reviver-no-2-corpse-reviver-2-2</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4802,6 +5137,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/buttery-nipple-buttery-nipple-shot</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/jagerbomb</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4837,6 +5177,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/classic-dry-martini-dry-martini</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/lemon-twist-martini</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4848,6 +5193,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/blood-orange-cosmopolitan</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/vesper-martini-vesper-martini-2</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4953,6 +5303,16 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/apple-cider-vinegar-tonic</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/green-goddess-detox-green-goddess-detox-v2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/turmeric-ginger-wellness-shot-turmeric-ginger-wellness-shot</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5072,6 +5432,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/irish-coffee-irish-coffee</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/frozen-strawberry-lemonade</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5172,6 +5537,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/blackberry-sage-smash-virgin-blackberry-sage-smash</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/frozen-virgin-mango-margarita</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5193,6 +5563,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/pear-ginger-mocktail</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/blueberry-lavender-lemonade-blueberry-lavender-lemonade</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5222,6 +5597,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/strawberry-basil-smash-virgin-strawberry-basil-smash</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/turmeric-ginger-tonic</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5238,6 +5618,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/mint-chocolate-frappe</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/carrot-orange-ginger-virgin-carrot-orange-ginger</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5278,6 +5663,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/dirty-shirley</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/apple-cider-mule-apple-cider-moscow-mule</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5332,6 +5722,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/green-detox-smoothie-green-detox-smoothie</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/keto-avocado-smoothie</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5372,7 +5767,32 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/collagen-beauty-smoothie-collagen-beauty-smoothie</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/homemade-electrolyte-water</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/aviation-aviation-4</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/corpse-reviver-no-2-corpse-reviver-2-3</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/penicillin-penicillin-3</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/boulevardier-boulevardier</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5382,7 +5802,37 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/paper-plane-paper-plane-3</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/jungle-bird-jungle-bird-4</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/bee-s-knees-bee-knees</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/clover-club-clover-club</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/vieux-carre</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/painkiller-painkiller-2</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/naked-and-famous-naked-and-famous</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5392,7 +5842,27 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/hemingway-daiquiri-hemingway-daiquiri</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/sazerac-sazerac</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/spicy-moscow-mule-moscow-mule-spicy</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/nojito</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/garden-spritz-seedlip-garden</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5732,12 +6202,62 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/paper-plane-paper-plane-4</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/penicillin-penicillin-4</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/last-word-last-word-3</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/french-75-french-75</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/aperol-spritz-aperol-spritz</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/tommy-s-margarita</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/paloma-paloma</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/jungle-bird-jungle-bird-5</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/virgin-aperol-spritz-virgin-aperol-spritz</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/strawberry-virgin-mojito-virgin-mojito-strawberry</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/sparkling-lavender-lemonade</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/arnold-palmer-arnold-palmer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5767,6 +6287,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/golden-milk-latte-golden-milk-latte</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/savory-bone-broth-tonic</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5777,7 +6302,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/london-fog-london-fog</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/masala-chai-latte</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/pumpkin-spice-latte-pumpkin-spice-latte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6022,6 +6557,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/green-goddess-smoothie-green-goddess-smoothie</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/immune-booster-shot</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -6053,6 +6593,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/matcha-protein-power-smoothie</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/natural-electrolyte-refresher-electrolyte-coconut-water</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6237,6 +6782,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/creamy-avocado-smoothie-creamy-avocado-green-smoothie</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/mint-chocolate-chip-milkshake</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -6382,6 +6932,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/arnold-palmer-iced-tea-arnold-palmer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/southern-sweet-tea</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -6393,6 +6948,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/raspberry-iced-tea</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/thai-iced-tea-iced-tea-thai</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6547,6 +7107,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ingredify.org/drink/watermelon-mint-agua-fresca-kidney-watermelon-mint-agua</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ingredify.org/drink/blueberry-lemon-kidney-water</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -6678,6 +7243,11 @@
   </url>
   <url>
     <loc>https://ingredify.org/drink/iced-brown-sugar-oatmilk-espresso</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ingredify.org/drink/iced-brown-sugar-oatmilk-espresso-iced-brown-sugar-oatmilk-espresso</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

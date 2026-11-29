@@ -1,4 +1,5 @@
 import { sampleRecipes, type Recipe } from "../data/recipes";
+import { createSlugRegistry } from "./uniqueSlugRegistry";
 
 /** URL-friendly slug from a recipe title, e.g. "Jalapeño Popper Wontons" -> "jalapeno-popper-wontons". */
 export function slugify(title: string): string {
@@ -11,21 +12,16 @@ export function slugify(title: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-// First recipe wins when two titles produce the same slug.
-const bySlug = new Map<string, Recipe>();
-for (const r of sampleRecipes) {
-  const s = slugify(r.title);
-  if (!bySlug.has(s)) bySlug.set(s, r);
-}
+const registry = createSlugRegistry(sampleRecipes, slugify);
 
 export function getRecipeBySlug(slug: string): Recipe | undefined {
-  return bySlug.get(slug);
+  return registry.get(slug);
 }
 
-export function recipePath(recipe: Pick<Recipe, "title">): string {
-  return `/recipe/${slugify(recipe.title)}`;
+export function recipePath(recipe: Pick<Recipe, "title"> & Partial<Recipe>): string {
+  return `/recipe/${registry.slugFor(recipe)}`;
 }
 
 export function allRecipeSlugs(): string[] {
-  return [...bySlug.keys()];
+  return registry.slugs();
 }
