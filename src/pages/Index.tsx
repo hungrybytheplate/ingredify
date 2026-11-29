@@ -983,7 +983,7 @@ const Index = () => {
                 >
                   <summary className="flex min-h-10 cursor-pointer list-none items-center justify-between gap-3">
                     <span>
-                      <h2 className="font-serif text-xl font-semibold text-foreground">🦃 Holiday Drinks</h2>
+                      <h2 className="font-serif text-xl font-semibold text-foreground">🍾 Holiday Drinks</h2>
                       <span className="block text-sm text-muted-foreground mt-1">Cider, punch, eggnog and cocktails for the season.</span>
                     </span>
                     <span className="shrink-0 rounded-full bg-primary px-3 py-1.5 text-sm font-medium text-primary-foreground group-open:hidden">See drinks</span>
