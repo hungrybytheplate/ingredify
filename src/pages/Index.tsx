@@ -1,5 +1,5 @@
 import { ThanksgivingMenu } from "@/components/ThanksgivingMenu";
-import { useState, useCallback, useEffect, useRef, lazy, Suspense } from "react";
+import { useState, useCallback, useEffect, useRef, lazy, Suspense, useMemo, useDeferredValue } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Header } from "@/components/Header";
 import { SEOHead, generateRecipeCollectionSchema, generateMealPlanningGuideSchema, injectStructuredData } from "@/components/SEOHead";
@@ -436,16 +436,22 @@ const Index = () => {
     }, description: 'Close dialogs' },
   ]);
 
-  const allRecipes = getRecipesForIngredients(selectedIngredients);
-  const allDrinks = getDrinksForIngredients(selectedDrinkIngredients);
-  
+  // Matching scans the whole catalog, so run it only when inputs change and
+  // defer it so ingredient taps paint immediately (INP).
+  const deferredIngredients = useDeferredValue(selectedIngredients);
+  const deferredDrinkIngredients = useDeferredValue(selectedDrinkIngredients);
+  const allRecipes = useMemo(() => getRecipesForIngredients(deferredIngredients), [deferredIngredients]);
+  const allDrinks = useMemo(() => getDrinksForIngredients(deferredDrinkIngredients), [deferredDrinkIngredients]);
+
   // Filter by search
-  const recipes = allRecipes.filter(r => 
-    r.title.toLowerCase().includes(recipeSearch.toLowerCase())
-  );
-  const drinks = allDrinks.filter(d => 
-    d.title.toLowerCase().includes(drinkSearch.toLowerCase())
-  );
+  const recipes = useMemo(() => {
+    const q = recipeSearch.toLowerCase();
+    return allRecipes.filter(r => r.title.toLowerCase().includes(q));
+  }, [allRecipes, recipeSearch]);
+  const drinks = useMemo(() => {
+    const q = drinkSearch.toLowerCase();
+    return allDrinks.filter(d => d.title.toLowerCase().includes(q));
+  }, [allDrinks, drinkSearch]);
 
   // Cook mode handlers
   const handleToggleIngredient = (id: string) => {
