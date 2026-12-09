@@ -258,7 +258,7 @@ export function CookingMode({ recipe, open, onClose, servingMultiplier = 1 }: Co
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="fixed inset-0 z-[9999] bg-background flex flex-col"
+      className="fixed inset-0 w-screen h-[100dvh] overflow-hidden z-[9999] bg-background flex flex-col"
     >
       {/* Header */}
       <div className="flex items-center justify-between px-4 py-3 border-b bg-card/95 backdrop-blur-sm safe-area-top">
@@ -266,12 +266,13 @@ export function CookingMode({ recipe, open, onClose, servingMultiplier = 1 }: Co
           variant="ghost"
           size="icon"
           onClick={handleClose}
-          className="h-10 w-10 rounded-full"
+          aria-label="Close cooking mode"
+          className="h-10 w-10 shrink-0 rounded-full"
         >
           <X className="h-5 w-5" />
         </Button>
         
-        <div className="flex-1 text-center">
+        <div className="min-w-0 flex-1 text-center">
           <h1 className="font-serif text-lg font-semibold line-clamp-1 px-2">
             {recipe.title}
           </h1>
@@ -284,8 +285,10 @@ export function CookingMode({ recipe, open, onClose, servingMultiplier = 1 }: Co
           variant="ghost"
           size="icon"
           onClick={() => setShowIngredients(!showIngredients)}
+          aria-label={showIngredients ? "Hide ingredients" : "Show ingredients"}
+          aria-expanded={showIngredients}
           className={cn(
-            "h-10 w-10 rounded-full",
+            "h-10 w-10 shrink-0 rounded-full",
             showIngredients && "bg-primary/10 text-primary"
           )}
         >
@@ -340,17 +343,17 @@ export function CookingMode({ recipe, open, onClose, servingMultiplier = 1 }: Co
                   </Badge>
                 )}
               </h3>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="grid grid-cols-1 min-[400px]:grid-cols-2 gap-2">
                 {recipe.ingredients.map((ing, i) => {
                   const ingredientAmount = recipe.ingredientAmounts?.find(a => a.id === ing);
                   return (
                     <div
                       key={i}
-                      className="flex items-center gap-2 text-sm p-2 rounded-lg bg-muted/50"
+                      className="min-w-0 flex flex-wrap items-center gap-2 text-sm p-2 rounded-lg bg-muted/50"
                     >
-                      <span className="capitalize">{ing.replace("-", " ")}</span>
+                      <span className="min-w-0 break-words capitalize">{ing.replace(/-/g, " ")}</span>
                       {ingredientAmount && (
-                        <span className="text-xs text-muted-foreground ml-auto">
+                        <span className="text-xs text-muted-foreground ml-auto text-right">
                           {scaleIngredientAmount(ingredientAmount.amount, ingredientAmount.unit, servingMultiplier)}
                         </span>
                       )}
