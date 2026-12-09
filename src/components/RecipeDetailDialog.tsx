@@ -1,4 +1,4 @@
-import { scaleInstruction } from "@/lib/scaleInstruction";
+import { scaleInstruction, scaleIngredientAmount } from "@/lib/scaleInstruction";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -332,6 +332,7 @@ export function RecipeDetailDialog({
                   variant="ghost"
                   size="icon"
                   className="h-5 w-5 sm:h-6 sm:w-6"
+                  aria-label="Fewer servings"
                   onClick={() => setServingMultiplier(m => Math.max(0.5, m - 0.5))}
                   disabled={servingMultiplier <= 0.5}
                 >
@@ -342,6 +343,7 @@ export function RecipeDetailDialog({
                   variant="ghost"
                   size="icon"
                   className="h-5 w-5 sm:h-6 sm:w-6"
+                  aria-label="More servings"
                   onClick={() => setServingMultiplier(m => m + 0.5)}
                 >
                   <Plus className="h-2.5 w-2.5 sm:h-3 sm:w-3" />
@@ -444,7 +446,7 @@ export function RecipeDetailDialog({
                           </span>
                           {ingredientAmount && (
                             <span className="text-[10px] sm:text-xs text-muted-foreground whitespace-nowrap">
-                              {scaleAmount(ingredientAmount.amount)} {ingredientAmount.unit}
+                              {scaleIngredientAmount(ingredientAmount.amount, ingredientAmount.unit, servingMultiplier)}
                             </span>
                           )}
                         </div>

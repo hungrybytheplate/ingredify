@@ -1,4 +1,4 @@
-import { scaleInstruction } from "@/lib/scaleInstruction";
+import { scaleInstruction, scaleIngredientAmount } from "@/lib/scaleInstruction";
 import { useState, useEffect, useCallback, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -351,7 +351,7 @@ export function CookingMode({ recipe, open, onClose, servingMultiplier = 1 }: Co
                       <span className="capitalize">{ing.replace("-", " ")}</span>
                       {ingredientAmount && (
                         <span className="text-xs text-muted-foreground ml-auto">
-                          {scaleAmount(ingredientAmount.amount)} {ingredientAmount.unit}
+                          {scaleIngredientAmount(ingredientAmount.amount, ingredientAmount.unit, servingMultiplier)}
                         </span>
                       )}
                     </div>

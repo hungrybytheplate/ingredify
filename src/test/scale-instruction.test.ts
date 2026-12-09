@@ -22,3 +22,13 @@ describe("scaleInstruction", () => {
     expect(scaleInstruction("Add 1 1/2 cups milk.", 0.5)).toBe("Add 3/4 cup milk.");
   });
 });
+
+import { scaleIngredientAmount } from "@/lib/scaleInstruction";
+describe("scaleIngredientAmount", () => {
+  it("uses fractions and fitting units", () => {
+    expect(scaleIngredientAmount("3", "cups", 0.5)).toBe("1 1/2 cups");
+    expect(scaleIngredientAmount("1", "cup, softened", 0.5)).toBe("1/2 cup, softened");
+    expect(scaleIngredientAmount("1", "cup, softened", 2)).toBe("2 cups, softened");
+    expect(scaleIngredientAmount("0.5", "tsp", 0.5)).toBe("1/4 tsp");
+  });
+});

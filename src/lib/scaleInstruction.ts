@@ -61,3 +61,13 @@ export function scaleInstruction(text: string, multiplier: number): string {
     return `${pre}${first}${second}${sp}${fitUnit(unit, lastN)}`;
   });
 }
+
+// Scales an ingredient-list amount and fits the unit's first word to the new quantity,
+// so the list reads the same way as the scaled steps ("1 1/2 cups", "1/4 tsp").
+export function scaleIngredientAmount(amount: string, unit: string, multiplier: number): string {
+  const n = parseFloat(amount);
+  if (isNaN(n)) return `${amount} ${unit}`.trim();
+  const q = n * multiplier;
+  const fitted = unit.replace(/^([A-Za-zñ]+(?: (?:yolk|white)s?)?)/, (w) => fitUnit(w, q));
+  return `${formatQuantity(q)} ${fitted}`.trim();
+}
