@@ -118,6 +118,7 @@ export const pantryItems: IngredientCategory[] = [
       { id: "yacon-syrup", name: "Yacon Syrup", emoji: "🌿" },
       { id: "italian-dressing", name: "Italian Dressing", emoji: "🥗" },
       { id: "ranch-dressing", name: "Ranch Dressing", emoji: "🥗" },
+      { id: "mayonnaise", name: "Mayonnaise", emoji: "🥣" },
       { id: "caesar-dressing", name: "Caesar Dressing", emoji: "🥗" },
       { id: "thousand-island", name: "Thousand Island Dressing", emoji: "🥗" },
       { id: "blue-cheese-dressing", name: "Blue Cheese Dressing", emoji: "🥗" },
