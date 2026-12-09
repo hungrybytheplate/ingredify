@@ -1,3 +1,4 @@
+import { scaleInstruction } from "@/lib/scaleInstruction";
 import { useState, useEffect, useCallback, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -427,7 +428,7 @@ export function CookingMode({ recipe, open, onClose, servingMultiplier = 1 }: Co
               "text-base sm:text-lg leading-relaxed",
               completedSteps.includes(currentStep) && "text-muted-foreground line-through"
             )}>
-              {recipe.instructions[currentStep]}
+              {scaleInstruction(recipe.instructions[currentStep], servingMultiplier)}
             </p>
 
             {/* Timer buttons for this step */}
