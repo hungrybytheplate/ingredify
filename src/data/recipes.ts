@@ -5364,7 +5364,16 @@ export const sampleRecipes: Recipe[] = [
     description: "Perfect cut-out cookies for decorating with royal icing",
     cookTime: "40 min",
     servings: 36,
-    ingredients: ["flour", "butter", "sugar-white", "eggs", "vanilla", "baking-powder", "salt", "cream", "vanilla-extract"],
+    ingredients: ["flour", "butter", "sugar-white", "eggs", "vanilla-extract", "baking-powder", "salt"],
+    ingredientAmounts: [
+      { id: "flour", amount: "3", unit: "cups" },
+      { id: "butter", amount: "1", unit: "cup, softened" },
+      { id: "sugar-white", amount: "1", unit: "cup" },
+      { id: "eggs", amount: "1", unit: "large" },
+      { id: "vanilla-extract", amount: "2", unit: "tsp" },
+      { id: "baking-powder", amount: "2", unit: "tsp" },
+      { id: "salt", amount: "0.5", unit: "tsp" },
+    ],
     instructions: [
       "Cream 1 cup softened butter with 1 cup sugar until light and fluffy.",
       "Beat in 1 egg and 2 tsp vanilla extract.",
