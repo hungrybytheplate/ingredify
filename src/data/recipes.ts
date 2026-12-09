@@ -355,6 +355,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 2,
     ingredients: ["eggs", "beans", "cheese", "onion", "bell-pepper", "flour", "salt", "hot-sauce", "tortillas", "oil"],
+    ingredientAmounts: [
+      { id: "eggs", amount: "4", unit: "" },
+      { id: "beans", amount: "1", unit: "cup" },
+    ],
   instructions: [
       "Crack 4 eggs into a bowl, add ½ teaspoon salt. Whisk until combined. Cook in a buttered pan over medium-low heat, stirring gently, until soft curds form (about 3 minutes). Set aside.",
       "In a small saucepan, heat 1 cup of beans over medium heat. Stir occasionally until warmed through, about 3-4 minutes. Keep warm.",
@@ -381,6 +385,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "10 min",
     servings: 1,
     ingredients: ["banana", "berries", "yogurt", "honey", "coconut-milk", "oats", "granola"],
+    ingredientAmounts: [
+      { id: "berries", amount: "1", unit: "cup" },
+      { id: "honey", amount: "1", unit: "tablespoon" },
+    ],
   instructions: [
       "Add 2 frozen bananas (peel and freeze ripe bananas overnight), 1 cup frozen berries, and ½ cup coconut milk to a high-speed blender. You want it thick like soft-serve ice cream.",
       "Blend on low, using the tamper to push ingredients down. Increase to high and blend for 30-60 seconds. The mixture should be very thick and creamy—add a splash more coconut milk only if needed.",
@@ -407,6 +415,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 6,
     ingredients: ["eggs", "spinach", "cheese", "onion", "salt", "pepper", "milk", "butter"],
+    ingredientAmounts: [
+      { id: "eggs", amount: "8", unit: "" },
+      { id: "spinach", amount: "2", unit: "cups" },
+      { id: "cheese", amount: "1", unit: "tablespoon" },
+    ],
   instructions: [
       "Preheat your oven to 350°F (175°C). Generously grease a 12-cup muffin tin with butter or cooking spray to prevent sticking.",
       "In a large bowl, whisk together 8 eggs, ¼ cup milk, ½ teaspoon salt, and ¼ teaspoon pepper until well combined and slightly frothy.",
@@ -1412,6 +1425,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 2,
     ingredients: ["chicken", "lettuce", "tomato", "cucumber", "olives", "cheese", "olive-oil", "lemon", "oregano", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "2", unit: "" },
+      { id: "lettuce", amount: "1", unit: "head" },
+      { id: "cucumber", amount: "1", unit: "" },
+      { id: "olives", amount: "3", unit: "tablespoons" },
+      { id: "olive-oil", amount: "3", unit: "tablespoons" },
+      { id: "lemon", amount: "1", unit: "" },
+      { id: "oregano", amount: "1", unit: "teaspoon" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
   instructions: [
       "Season 2 chicken breasts with 1 teaspoon salt, ½ teaspoon pepper, and 1 teaspoon dried oregano. Let sit at room temperature for 10 minutes.",
       "Preheat a grill pan or outdoor grill to medium-high heat. Brush with olive oil. Grill chicken for 6-7 minutes per side until internal temperature reaches 165°F. Let rest 5 minutes, then slice into strips.",
@@ -1444,6 +1467,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["pasta", "bell-pepper", "zucchini", "tomato", "garlic", "olive-oil", "basil", "cheese", "parmesan"],
+    ingredientAmounts: [
+      { id: "pasta", amount: "12", unit: "oz" },
+      { id: "bell-pepper", amount: "1", unit: "" },
+      { id: "zucchini", amount: "1", unit: "" },
+      { id: "garlic", amount: "3", unit: "cloves" },
+      { id: "olive-oil", amount: "3", unit: "tablespoons" },
+    ],
   instructions: [
       "Bring a large pot of salted water to a rolling boil. Add 12 oz pasta and cook according to package directions until al dente (usually 8-10 minutes). Reserve 1 cup pasta water before draining.",
       "While pasta cooks, slice 1 bell pepper, 1 zucchini, and 2 tomatoes into thin strips. Mince 3 cloves of garlic.",
@@ -1471,6 +1501,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "10 min",
     servings: 2,
     ingredients: ["tuna", "bread", "lettuce", "tomato", "onion", "sour-cream", "mustard", "mayonnaise", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "tuna", amount: "2", unit: "cans" },
+      { id: "bread", amount: "4", unit: "slices" },
+      { id: "sour-cream", amount: "3", unit: "tablespoons" },
+      { id: "mustard", amount: "1", unit: "tablespoon" },
+    ],
   instructions: [
       "Open 2 cans of tuna and drain well, pressing with a fork to remove excess liquid. Transfer to a medium bowl and flake with a fork.",
       "Add 3 tablespoons of sour cream (or mayonnaise) and 1 tablespoon of mustard to the tuna. Mix until creamy and well combined.",
@@ -1491,6 +1527,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "15 min",
     servings: 2,
     ingredients: ["lettuce", "cheese", "bread", "garlic", "lemon", "olive-oil", "eggs", "parmesan", "pepper", "salt", "mayo"],
+    ingredientAmounts: [
+      { id: "lettuce", amount: "1", unit: "head" },
+      { id: "bread", amount: "2", unit: "slices" },
+      { id: "lemon", amount: "1", unit: "" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+      { id: "eggs", amount: "1", unit: "" },
+      { id: "mayo", amount: "1", unit: "tablespoon" },
+    ],
   instructions: [
       "Wash and dry 1 head of romaine lettuce thoroughly. Tear into 2-inch pieces and place in a large salad bowl. Refrigerate to keep crisp.",
       "For croutons: Cut 2 slices of bread into ¾-inch cubes. Toss with 2 tablespoons olive oil and 1 minced garlic clove. Spread on a baking sheet and toast at 375°F for 10-12 minutes until golden, stirring halfway.",
@@ -1556,6 +1600,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 2,
     ingredients: ["chicken", "lettuce", "cheese", "flour", "garlic", "lemon", "olive-oil", "tortillas", "parmesan", "pepper", "salt", "garlic-powder"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "2", unit: "" },
+      { id: "lettuce", amount: "4", unit: "cups" },
+      { id: "flour", amount: "2", unit: "large" },
+      { id: "olive-oil", amount: "1", unit: "tablespoon" },
+      { id: "tortillas", amount: "2", unit: "large" },
+    ],
   instructions: [
       "Pound 2 chicken breasts to ½-inch thickness for even cooking. Season both sides generously with salt, pepper, and garlic powder. Let rest 10 minutes.",
       "Preheat grill pan over medium-high heat. Brush with olive oil. Grill chicken 5-6 minutes per side until internal temp reaches 165°F. Rest 5 minutes, then slice into ½-inch strips.",
@@ -1656,6 +1707,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "10 min",
     servings: 1,
     ingredients: ["bread", "cheese", "tomato", "basil", "olive-oil", "balsamic", "salt", "mozzarella", "pepper", "balsamic-vinegar"],
+    ingredientAmounts: [
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+      { id: "balsamic", amount: "1", unit: "tablespoon" },
+      { id: "balsamic-vinegar", amount: "1", unit: "tablespoon" },
+    ],
   instructions: [
       "Slice a fresh baguette or ciabatta in half lengthwise. Toast cut-side down in a pan with a drizzle of olive oil until light golden, about 2 minutes.",
       "Slice fresh mozzarella into ¼-inch thick rounds. Slice 2 ripe tomatoes to similar thickness. Pat tomatoes dry to prevent soggy bread.",
@@ -1677,6 +1733,17 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 2,
     ingredients: ["pasta", "carrot", "cucumber", "bell-pepper", "soy-sauce", "ginger", "garlic", "vegetable-oil", "rice-vinegar", "rice-noodles", "sesame-oil"],
+    ingredientAmounts: [
+      { id: "carrot", amount: "1", unit: "" },
+      { id: "cucumber", amount: "1", unit: "" },
+      { id: "bell-pepper", amount: "1", unit: "" },
+      { id: "soy-sauce", amount: "3", unit: "tablespoons" },
+      { id: "ginger", amount: "1", unit: "teaspoon" },
+      { id: "vegetable-oil", amount: "2", unit: "tablespoons" },
+      { id: "rice-vinegar", amount: "1", unit: "tablespoon" },
+      { id: "rice-noodles", amount: "8", unit: "oz" },
+      { id: "sesame-oil", amount: "1", unit: "teaspoon" },
+    ],
   instructions: [
       "Bring a large pot of water to boil. Cook 8 oz thin rice noodles or spaghetti according to package directions. Drain and immediately rinse under cold running water for 1 minute to stop cooking and remove starch.",
       "While noodles cook, julienne 1 carrot, 1 cucumber, and 1 bell pepper into thin matchstick-sized strips, about 2 inches long.",
@@ -1698,6 +1765,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "15 min",
     servings: 2,
     ingredients: ["avocado", "tuna", "onion", "lemon", "salt", "pepper", "celery", "olive-oil"],
+    ingredientAmounts: [
+      { id: "avocado", amount: "4", unit: "" },
+      { id: "tuna", amount: "2", unit: "cans" },
+      { id: "celery", amount: "1", unit: "stalk" },
+    ],
   instructions: [
       "Cut 2 ripe avocados in half lengthwise, running your knife around the pit. Twist to separate halves. Remove pit by carefully tapping it with your knife blade and twisting.",
       "Drain 2 cans of tuna well. Transfer to a bowl and flake with a fork. Finely dice ¼ cup red onion and 1 stalk celery into small pieces.",
@@ -1719,6 +1791,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "10 min",
     servings: 2,
     ingredients: ["chickpeas", "cucumber", "tomato", "onion", "parsley", "lemon", "olive-oil", "pepper", "salt", "mint"],
+    ingredientAmounts: [
+      { id: "cucumber", amount: "1", unit: "medium" },
+      { id: "lemon", amount: "1", unit: "" },
+      { id: "olive-oil", amount: "3", unit: "tablespoons" },
+    ],
   instructions: [
       "Open and drain 1 can (15 oz) of chickpeas. Rinse thoroughly under cold water and drain well. Pat dry with paper towels for better texture.",
       "Dice 1 medium cucumber, 2 Roma tomatoes, and ¼ red onion into ½-inch pieces. Keep the pieces uniform for even bites.",
@@ -2409,6 +2486,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["chicken", "butter", "garlic", "thyme", "lemon", "salt", "pepper"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "4", unit: "" },
+      { id: "butter", amount: "2", unit: "tablespoons" },
+      { id: "thyme", amount: "1", unit: "teaspoon" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
   instructions: [
       "Pat 4 chicken thighs or breasts completely dry with paper towels—this is essential for browning. Season generously on both sides with 1 teaspoon salt, ½ teaspoon pepper, and 1 teaspoon dried thyme.",
       "Heat a large heavy skillet (cast iron is ideal) over medium-high heat. Add 2 tablespoons butter. When it foams and the foam subsides, the pan is ready.",
@@ -2437,6 +2520,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["beef", "bell-pepper", "broccoli", "carrot", "soy-sauce", "garlic", "ginger", "vegetable-oil"],
+    ingredientAmounts: [
+      { id: "bell-pepper", amount: "1", unit: "" },
+      { id: "broccoli", amount: "2", unit: "cups" },
+      { id: "carrot", amount: "1", unit: "" },
+      { id: "garlic", amount: "3", unit: "cloves" },
+      { id: "vegetable-oil", amount: "2", unit: "tablespoons" },
+    ],
   instructions: [
       "Slice 1 lb flank steak or sirloin against the grain into very thin strips (⅛-inch). Freezing the meat for 20 minutes makes slicing easier. Toss with 1 tablespoon soy sauce and set aside.",
       "Prep all vegetables: slice 1 bell pepper into strips, cut 2 cups broccoli into small florets, and slice 1 carrot into thin coins. Mince 3 cloves garlic and 1 inch fresh ginger.",
@@ -2468,6 +2558,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["pasta", "tomatoes", "cream", "garlic", "basil", "cheese", "olive-oil", "onion", "red-pepper-flakes", "parmesan", "salt"],
+    ingredientAmounts: [
+      { id: "pasta", amount: "1", unit: "lb" },
+      { id: "garlic", amount: "4", unit: "" },
+      { id: "olive-oil", amount: "3", unit: "tablespoons" },
+      { id: "onion", amount: "1", unit: "small" },
+    ],
   instructions: [
       "Bring a large pot of salted water to boil. Cook 1 lb pasta until al dente (1 minute less than package says—it will finish in the sauce). Reserve 1 cup pasta water before draining.",
       "While pasta cooks, mince 4 garlic cloves and dice 1 small onion. Heat 3 tablespoons olive oil in a large pan over medium heat.",
@@ -2526,6 +2622,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 2,
     ingredients: ["fish", "lemon", "garlic", "thyme", "rosemary", "olive-oil", "salt", "pepper", "salmon-fillet"],
+    ingredientAmounts: [
+      { id: "lemon", amount: "1", unit: "" },
+      { id: "garlic", amount: "2", unit: "cloves" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+      { id: "salmon-fillet", amount: "2", unit: "" },
+    ],
   instructions: [
       "Preheat your oven to 400°F (200°C). Line a baking sheet with parchment paper or foil for easy cleanup.",
       "Pat 2 salmon fillets (6 oz each) dry with paper towels. Place on the prepared baking sheet. Season with ½ teaspoon salt and ¼ teaspoon pepper.",
@@ -2554,6 +2656,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "35 min",
     servings: 4,
     ingredients: ["chicken", "coconut-milk", "onion", "garlic", "ginger", "curry-powder", "tomatoes", "rice", "oil"],
+    ingredientAmounts: [
+      { id: "onion", amount: "1", unit: "large" },
+      { id: "garlic", amount: "4", unit: "" },
+      { id: "ginger", amount: "1", unit: "teaspoon" },
+      { id: "curry-powder", amount: "2", unit: "tablespoons" },
+      { id: "tomatoes", amount: "1", unit: "can" },
+    ],
   instructions: [
       "Dice 1 large onion. Mince 4 garlic cloves and 1 inch of fresh ginger (or use 1 teaspoon ground ginger). Cut 1½ lbs chicken thighs into 2-inch pieces.",
       "Heat 2 tablespoons oil in a large deep pan or Dutch oven over medium heat. Sauté onion for 5 minutes until softened and translucent.",
@@ -2585,6 +2694,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["shrimp", "pasta", "garlic", "butter", "lemon", "parsley", "olive-oil", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "shrimp", amount: "1", unit: "lb" },
+      { id: "garlic", amount: "6", unit: "cloves" },
+      { id: "butter", amount: "2", unit: "tablespoons" },
+      { id: "lemon", amount: "2", unit: "" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+    ],
   instructions: [
       "Bring a large pot of salted water to boil. Cook 12 oz linguine or spaghetti until al dente. Reserve 1 cup pasta water before draining.",
       "While pasta cooks, mince 6 cloves of garlic. Pat 1 lb large shrimp dry with paper towels and season with salt and pepper.",
@@ -2615,6 +2731,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 4,
     ingredients: ["bell-pepper", "beef", "rice", "tomatoes", "onion", "garlic", "cheese", "italian-seasoning", "salt"],
+    ingredientAmounts: [
+      { id: "bell-pepper", amount: "4", unit: "large" },
+      { id: "beef", amount: "1", unit: "lb" },
+      { id: "rice", amount: "1", unit: "cup" },
+      { id: "tomatoes", amount: "1", unit: "can" },
+      { id: "italian-seasoning", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Preheat oven to 375°F (190°C). Cut the tops off 4 large bell peppers about ½ inch from the top. Remove the seeds and white membranes. Stand peppers upright in a baking dish.",
       "Cook 1 cup rice according to package directions. Meanwhile, brown 1 lb ground beef in a large skillet over medium-high heat for 6-8 minutes, breaking into crumbles. Drain excess fat.",
@@ -2671,6 +2794,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["broccoli", "bell-pepper", "carrot", "mushroom", "garlic", "ginger", "soy-sauce", "vegetable-oil"],
+    ingredientAmounts: [
+      { id: "broccoli", amount: "2", unit: "cups" },
+      { id: "bell-pepper", amount: "1", unit: "" },
+      { id: "carrot", amount: "1", unit: "" },
+      { id: "mushroom", amount: "8", unit: "oz" },
+      { id: "garlic", amount: "3", unit: "" },
+      { id: "soy-sauce", amount: "3", unit: "tablespoons" },
+      { id: "vegetable-oil", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Prep all vegetables before heating the wok: Cut 2 cups broccoli into small florets. Slice 1 bell pepper into strips. Slice 1 carrot into thin coins. Slice 8 oz mushrooms. Mince 3 garlic cloves and 1 inch fresh ginger.",
       "Heat a wok or large skillet over HIGH heat until smoking, about 2-3 minutes. Add 2 tablespoons vegetable oil and swirl to coat. The oil should shimmer immediately.",
@@ -2732,6 +2864,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["chicken", "rice", "soy-sauce", "honey", "garlic", "ginger", "broccoli", "carrot", "teriyaki-sauce", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "rice", amount: "2", unit: "cups" },
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+      { id: "broccoli", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Cook 2 cups jasmine rice according to package. Fluff with fork and keep warm. Cut 1½ lbs chicken thighs into 2-inch pieces.",
       "Make teriyaki sauce: In a small saucepan, whisk ½ cup soy sauce, ¼ cup honey, 3 minced garlic cloves, 1 tablespoon grated ginger, and 2 tablespoons water. Simmer 5 minutes until slightly thickened. Reserve half for serving.",
@@ -2763,6 +2900,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "40 min",
     servings: 4,
     ingredients: ["rice", "mushroom", "onion", "garlic", "butter", "cheese", "thyme", "olive-oil", "vegetable-broth", "parmesan", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "mushroom", amount: "12", unit: "oz" },
+      { id: "onion", amount: "1", unit: "small" },
+      { id: "garlic", amount: "3", unit: "" },
+      { id: "butter", amount: "2", unit: "tablespoons" },
+      { id: "thyme", amount: "1", unit: "teaspoon" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+      { id: "vegetable-broth", amount: "6", unit: "cups" },
+    ],
     instructions: [
       "Heat 6 cups chicken or vegetable broth in a saucepan and keep at a low simmer throughout cooking. Slice 12 oz mixed mushrooms. Dice 1 small onion and mince 3 garlic cloves.",
       "In a large skillet, heat 2 tablespoons olive oil over medium-high heat. Add mushrooms in a single layer—don't crowd. Cook without stirring 3 minutes until browned. Stir, cook 2 more minutes. Season with salt, remove and set aside.",
@@ -2797,6 +2943,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["beef", "taco-seasoning", "lettuce", "tomato", "cheese", "sour-cream", "onion", "garlic-powder", "chili-powder", "paprika", "cumin", "salt"],
+    ingredientAmounts: [
+      { id: "beef", amount: "1", unit: "lb" },
+      { id: "taco-seasoning", amount: "2", unit: "tablespoons" },
+      { id: "lettuce", amount: "2", unit: "cups" },
+      { id: "cheese", amount: "1", unit: "cup" },
+      { id: "cumin", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Heat a large skillet over medium-high heat. Add 1 lb ground beef, breaking into crumbles with a wooden spoon. Cook 6-8 minutes until no pink remains. Drain excess fat, leaving about 1 tablespoon in the pan.",
       "Add ½ diced onion to the beef. Cook 3 minutes until softened. Add 2 tablespoons taco seasoning (or 1 teaspoon each cumin, chili powder, paprika, plus ½ teaspoon garlic powder and salt).",
@@ -2834,6 +2987,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["shrimp", "coconut-milk", "bell-pepper", "garlic", "ginger", "curry-powder", "lime", "rice", "chicken-broth", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "shrimp", amount: "1", unit: "lb" },
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+      { id: "curry-powder", amount: "2", unit: "tablespoons" },
+      { id: "lime", amount: "1", unit: "" },
+    ],
     instructions: [
       "Start rice first: Cook 1½ cups jasmine rice according to package. Keep warm. Pat 1 lb large shrimp dry and season with salt and pepper.",
       "Heat 1 tablespoon oil in a large skillet over medium heat. Add 3 minced garlic cloves and 1 tablespoon minced fresh ginger. Stir 30 seconds until fragrant—don't let it brown.",
@@ -2871,6 +3030,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 6,
     ingredients: ["pasta", "tomatoes", "cheese", "garlic", "basil", "italian-seasoning", "marinara-sauce", "mozzarella", "parmesan", "ricotta", "pepper", "salt", "egg"],
+    ingredientAmounts: [
+      { id: "pasta", amount: "1", unit: "lb" },
+      { id: "cheese", amount: "15", unit: "oz" },
+      { id: "mozzarella", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Preheat oven to 375°F (190°C). Bring a large pot of salted water to boil. Cook 1 lb ziti pasta for 2 minutes less than package directions (it will finish in the oven). Drain and set aside.",
       "In a bowl, mix 15 oz ricotta cheese with 1 beaten egg, ¼ cup chopped fresh basil, 2 minced garlic cloves, ½ teaspoon salt, and ¼ teaspoon pepper until smooth.",
@@ -2905,6 +3069,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "35 min",
     servings: 4,
     ingredients: ["chicken", "honey", "garlic", "soy-sauce", "butter", "thyme", "salt", "pepper"],
+    ingredientAmounts: [
+      { id: "soy-sauce", amount: "3", unit: "tablespoons" },
+      { id: "butter", amount: "2", unit: "tablespoons" },
+      { id: "thyme", amount: "1", unit: "teaspoon" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Pat 4 bone-in, skin-on chicken thighs very dry with paper towels—this is crucial for crispy skin. Season both sides generously with 1 teaspoon salt and ½ teaspoon pepper.",
       "Place thighs skin-side down in a cold large skillet. Turn heat to medium. Cook without moving for 12-15 minutes. The fat will render slowly and skin will become deeply golden and crispy.",
@@ -2939,6 +3109,17 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "60 min",
     servings: 8,
     ingredients: ["pasta", "zucchini", "spinach", "mushroom", "cheese", "cream", "garlic", "basil", "lasagna-noodles", "mozzarella", "olive-oil", "parmesan", "butter", "pepper", "nutmeg", "flour", "salt", "milk"],
+    ingredientAmounts: [
+      { id: "zucchini", amount: "2", unit: "medium" },
+      { id: "spinach", amount: "10", unit: "oz" },
+      { id: "mushroom", amount: "8", unit: "oz" },
+      { id: "garlic", amount: "4", unit: "" },
+      { id: "lasagna-noodles", amount: "12", unit: "" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+      { id: "parmesan", amount: "1", unit: "cup" },
+      { id: "butter", amount: "4", unit: "tablespoons" },
+      { id: "milk", amount: "3", unit: "cups" },
+    ],
     instructions: [
       "Preheat oven to 375°F (190°C). Slice 2 medium zucchini, 8 oz mushrooms. Thaw and squeeze dry 10 oz frozen spinach. Mince 4 garlic cloves. Sauté vegetables in batches in 2 tablespoons olive oil until tender, 4-5 minutes each batch.",
       "Make béchamel sauce: Melt 4 tablespoons butter in a saucepan over medium heat. Whisk in ¼ cup flour, cook 1 minute. Slowly whisk in 3 cups milk. Simmer 5 minutes until thickened. Stir in 1 cup Parmesan and season with salt, pepper, and nutmeg.",
@@ -2964,6 +3145,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["beef", "broccoli", "garlic", "ginger", "soy-sauce", "vegetable-oil", "rice", "oyster-sauce", "brown-sugar"],
+    ingredientAmounts: [
+      { id: "broccoli", amount: "4", unit: "cups" },
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+      { id: "soy-sauce", amount: "2", unit: "tablespoons" },
+      { id: "vegetable-oil", amount: "2", unit: "tablespoons" },
+      { id: "oyster-sauce", amount: "2", unit: "tablespoons" },
+      { id: "brown-sugar", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Slice 1 lb flank steak against the grain into very thin strips (freeze for 20 minutes to make slicing easier). Marinate in 2 tablespoons soy sauce for 15 minutes while you prep other ingredients.",
       "Cut 4 cups broccoli into small florets. Bring a pot of salted water to boil. Blanch broccoli for 2 minutes until bright green and slightly tender. Immediately drain and rinse with cold water to stop cooking.",
@@ -2999,6 +3188,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["tofu", "broccoli", "bell-pepper", "carrot", "soy-sauce", "garlic", "ginger", "vegetable-oil", "green-onions", "sesame-seeds", "sesame-oil"],
+    ingredientAmounts: [
+      { id: "tofu", amount: "14", unit: "oz" },
+      { id: "broccoli", amount: "2", unit: "cups" },
+      { id: "bell-pepper", amount: "1", unit: "" },
+      { id: "carrot", amount: "1", unit: "" },
+      { id: "soy-sauce", amount: "3", unit: "tablespoons" },
+      { id: "garlic", amount: "3", unit: "" },
+      { id: "vegetable-oil", amount: "2", unit: "tablespoons" },
+      { id: "sesame-oil", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Press 14 oz extra-firm tofu: Wrap in paper towels, place on a plate, and set a heavy pan on top for 15-20 minutes. This removes moisture for crispier tofu. Cut into ¾-inch cubes.",
       "Heat a large non-stick skillet over medium-high heat with 2 tablespoons vegetable oil. Add tofu cubes in a single layer. Don't stir for 3-4 minutes until bottom is golden. Flip and brown other sides. Remove to a plate.",
@@ -3197,6 +3396,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["pasta", "butter", "parmesan", "cream", "garlic", "salt", "pepper", "parsley"],
+    ingredientAmounts: [
+      { id: "butter", amount: "4", unit: "tablespoons" },
+    ],
     instructions: [
       "Bring a large pot of generously salted water to boil. Cook 1 lb fettuccine according to package directions until al dente. Reserve 1 cup pasta water before draining.",
       "While pasta cooks, melt 4 tablespoons butter in a large skillet over medium heat. Add 3 minced garlic cloves and cook 1 minute until fragrant but not browned.",
@@ -3224,6 +3426,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["pasta", "tomato-sauce", "cream", "garlic", "onion", "parmesan", "basil", "red-pepper-flakes", "olive-oil", "tomatoes", "vodka"],
+    ingredientAmounts: [
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Bring a large pot of salted water to boil. Cook 1 lb penne until al dente, about 1 minute less than package directions. Reserve 1 cup pasta water, then drain.",
       "Heat 2 tablespoons olive oil in a large skillet over medium heat. Add 1 diced small onion and cook 5 minutes until soft. Add 4 minced garlic cloves, cook 1 minute.",
@@ -3252,6 +3457,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "40 min",
     servings: 6,
     ingredients: ["chicken", "tortillas", "cheese", "onion", "garlic", "cumin", "tomato-sauce", "sour-cream", "cilantro", "enchilada-sauce", "salt", "garlic-powder"],
+    ingredientAmounts: [
+      { id: "cheese", amount: "1", unit: "cup" },
+      { id: "cumin", amount: "1", unit: "teaspoon" },
+      { id: "enchilada-sauce", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Preheat oven to 375°F (190°C). Poach 1½ lbs chicken breasts in simmering salted water for 18-20 minutes until cooked through. Let cool slightly, then shred with two forks into bite-sized pieces.",
       "Mix shredded chicken with 1 cup shredded cheese, 1 teaspoon cumin, ½ teaspoon garlic powder, and salt to taste. This is your filling.",
@@ -3278,6 +3488,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "3 hours",
     servings: 8,
     ingredients: ["pork", "orange", "lime", "garlic", "cumin", "oregano", "salt", "pepper", "vegetable-oil", "bay-leaf", "pork-shoulder"],
+    ingredientAmounts: [
+      { id: "pork", amount: "3", unit: "lbs" },
+      { id: "orange", amount: "2", unit: "" },
+      { id: "lime", amount: "2", unit: "" },
+      { id: "cumin", amount: "2", unit: "teaspoons" },
+      { id: "oregano", amount: "1", unit: "teaspoon" },
+      { id: "salt", amount: "1", unit: "tablespoon" },
+      { id: "bay-leaf", amount: "1", unit: "" },
+      { id: "pork-shoulder", amount: "3", unit: "lbs" },
+    ],
     instructions: [
       "Cut 3 lbs pork shoulder (pork butt) into 3-inch chunks. Season generously with 1 tablespoon salt, 2 teaspoons cumin, 1 teaspoon oregano, ½ teaspoon pepper, and 6 minced garlic cloves. Rub spices into all surfaces.",
       "Place pork in a Dutch oven or slow cooker. Add the juice of 2 oranges and 2 limes, plus their spent halves. Add 1 bay leaf and enough water to come halfway up the meat.",
@@ -3305,6 +3525,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["chicken", "rice", "beans", "corn", "tomato", "avocado", "lettuce", "cheese", "lime", "cilantro", "chili-powder", "pepper", "cumin", "salt"],
+    ingredientAmounts: [
+      { id: "beans", amount: "1", unit: "can" },
+      { id: "avocado", amount: "1", unit: "" },
+      { id: "lettuce", amount: "2", unit: "cups" },
+      { id: "lime", amount: "1", unit: "" },
+      { id: "chili-powder", amount: "1", unit: "teaspoon" },
+      { id: "cumin", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Cook 1½ cups long-grain rice according to package. Fluff with fork and stir in juice of 1 lime and ¼ cup chopped cilantro. Cover to keep warm.",
       "Season 1½ lbs chicken breast with 1 teaspoon cumin, 1 teaspoon chili powder, salt, and pepper. Grill over medium-high heat 6-7 minutes per side until internal temp reaches 165°F. Let rest 5 minutes, then slice into strips.",
@@ -3328,6 +3556,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "15 min",
     servings: 2,
     ingredients: ["chicken", "tortillas", "cheese", "bell-pepper", "onion", "cumin", "sour-cream", "salsa", "flour", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "8", unit: "oz" },
+      { id: "cheese", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Season 8 oz chicken breast with ½ teaspoon cumin, salt, and pepper. Cook in an oiled skillet over medium-high heat for 6-7 minutes per side until internal temp reaches 165°F. Let rest 5 minutes, then slice into thin strips.",
       "In the same pan, add 1 tablespoon oil. Sauté ½ sliced bell pepper and ¼ sliced onion over medium-high heat for 4-5 minutes until slightly charred and tender. Season with salt.",
@@ -3355,6 +3587,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["shrimp", "eggs", "garlic", "green-onion", "bean-sprouts", "peanuts", "lime", "vegetable-oil", "tamarind-paste", "rice-noodles", "chili-flakes", "brown-sugar", "fish-sauce", "soy-sauce", "cilantro"],
+    ingredientAmounts: [
+      { id: "shrimp", amount: "8", unit: "oz" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "bean-sprouts", amount: "1", unit: "cup" },
+      { id: "tamarind-paste", amount: "2", unit: "tablespoons" },
+      { id: "rice-noodles", amount: "8", unit: "oz" },
+      { id: "brown-sugar", amount: "2", unit: "tablespoons" },
+      { id: "fish-sauce", amount: "3", unit: "tablespoons" },
+      { id: "soy-sauce", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Place 8 oz rice noodles in a large bowl. Cover with warm (not boiling) water and soak for 30-40 minutes until soft and pliable but not mushy. Drain well.",
       "Make the sauce: Whisk together 3 tablespoons fish sauce, 2 tablespoons tamarind paste (or lime juice), 2 tablespoons brown sugar, and 1 tablespoon soy sauce. Set aside.",
@@ -3381,6 +3623,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["rice", "eggs", "carrot", "peas", "green-onion", "garlic", "soy-sauce", "vegetable-oil", "salt"],
+    ingredientAmounts: [
+      { id: "rice", amount: "3", unit: "cups" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "carrot", amount: "1", unit: "" },
+      { id: "green-onion", amount: "4", unit: "" },
+      { id: "garlic", amount: "3", unit: "" },
+      { id: "soy-sauce", amount: "3", unit: "tablespoons" },
+      { id: "vegetable-oil", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "The secret to great fried rice is using DAY-OLD COLD RICE. Cook 3 cups rice a day ahead, spread on a sheet pan, and refrigerate uncovered. Fresh rice will be gummy.",
       "Prep all ingredients before cooking—this goes fast! Dice 1 carrot into small cubes. Thaw ½ cup frozen peas. Mince 3 garlic cloves. Slice 4 green onions (separate white and green parts).",
@@ -3407,6 +3658,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["chicken", "peanuts", "garlic", "ginger", "soy-sauce", "green-onion", "vegetable-oil", "rice", "red-pepper-flakes", "sesame-oil", "cornstarch", "sugar", "rice-vinegar"],
+    ingredientAmounts: [
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+      { id: "soy-sauce", amount: "2", unit: "tablespoons" },
+      { id: "rice", amount: "1", unit: "tablespoon" },
+      { id: "red-pepper-flakes", amount: "1", unit: "teaspoon" },
+      { id: "sesame-oil", amount: "1", unit: "teaspoon" },
+      { id: "sugar", amount: "2", unit: "teaspoons" },
+      { id: "rice-vinegar", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Cut 1½ lbs boneless chicken thighs into 1-inch cubes. Marinate in 2 tablespoons soy sauce, 1 tablespoon rice wine (or dry sherry), and 1 teaspoon cornstarch for 15 minutes.",
       "Make the sauce: Whisk 2 tablespoons soy sauce, 1 tablespoon rice vinegar, 2 teaspoons sugar, 1 teaspoon sesame oil, and 1 tablespoon cornstarch with 3 tablespoons water. Set aside.",
@@ -3434,6 +3694,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["chicken", "orange", "garlic", "ginger", "soy-sauce", "flour", "eggs", "vegetable-oil", "rice", "cornstarch", "sugar", "salt", "rice-vinegar"],
+    ingredientAmounts: [
+      { id: "orange", amount: "2", unit: "" },
+      { id: "ginger", amount: "1", unit: "teaspoon" },
+      { id: "soy-sauce", amount: "3", unit: "tablespoons" },
+      { id: "rice", amount: "1", unit: "tablespoon" },
+      { id: "cornstarch", amount: "1", unit: "tablespoon" },
+      { id: "sugar", amount: "3", unit: "tablespoons" },
+      { id: "rice-vinegar", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Cut 1½ lbs boneless chicken thighs into 1½-inch pieces. Season with ½ teaspoon salt. Set up breading: ½ cup flour in one bowl, 2 beaten eggs in another, ½ cup cornstarch in a third.",
       "Dredge chicken pieces in flour, dip in egg, then coat in cornstarch. Shake off excess. Let sit on a wire rack for 5 minutes (this helps coating adhere).",
@@ -3460,6 +3729,17 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "35 min",
     servings: 4,
     ingredients: ["chicken", "broccoli", "garlic", "ginger", "soy-sauce", "flour", "eggs", "vegetable-oil", "rice", "sesame-oil", "cornstarch", "sugar", "salt", "chicken-broth", "rice-vinegar"],
+    ingredientAmounts: [
+      { id: "broccoli", amount: "3", unit: "cups" },
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+      { id: "soy-sauce", amount: "3", unit: "tablespoons" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "rice", amount: "2", unit: "tablespoons" },
+      { id: "sesame-oil", amount: "1", unit: "teaspoon" },
+      { id: "cornstarch", amount: "1", unit: "tablespoon" },
+      { id: "sugar", amount: "3", unit: "tablespoons" },
+      { id: "rice-vinegar", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Cut 1½ lbs chicken thighs into 1½-inch pieces. Whisk 2 eggs with ½ teaspoon salt. Add chicken and toss to coat. Dredge in ½ cup flour mixed with ½ cup cornstarch.",
       "Heat 2 inches vegetable oil to 350°F. Fry chicken in batches 4-5 minutes until golden and crispy. Drain on paper towels. Cut 3 cups broccoli into florets and steam 4 minutes until bright green.",
@@ -3486,6 +3766,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["chicken", "coconut", "bell-pepper", "zucchini", "basil", "garlic", "ginger", "rice", "fish-sauce", "salt", "oil", "chicken-broth", "coconut-milk"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "1", unit: "lb" },
+      { id: "bell-pepper", amount: "1", unit: "" },
+      { id: "zucchini", amount: "1", unit: "small" },
+      { id: "basil", amount: "1", unit: "cup" },
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Cook 1½ cups jasmine rice according to package. Keep warm. Cut 1 lb chicken thighs into bite-sized pieces. Slice 1 bell pepper and 1 small zucchini into thin strips.",
       "Heat 1 tablespoon oil in a wok or large pan over medium-high heat. Add 2-3 tablespoons green curry paste (adjust to taste), 2 minced garlic cloves, and 1 tablespoon minced ginger. Stir 1 minute until fragrant.",
@@ -3513,6 +3800,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["chicken", "bread-crumbs", "eggs", "flour", "cabbage", "rice", "vegetable-oil", "panko-breadcrumbs", "pepper", "salt", "rice-vinegar"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "4", unit: "" },
+      { id: "rice", amount: "1", unit: "tablespoon" },
+      { id: "panko-breadcrumbs", amount: "1", unit: "cup" },
+      { id: "rice-vinegar", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Place 4 chicken breasts between plastic wrap. Pound to an even ½-inch thickness. Season both sides with salt and pepper.",
       "Set up breading station: ½ cup flour in one dish, 2 beaten eggs in another, 1 cup panko breadcrumbs in a third. Dredge chicken in flour (shake off excess), dip in egg (let excess drip), then press firmly into panko on both sides.",
@@ -3532,6 +3825,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "40 min",
     servings: 4,
     ingredients: ["chicken", "lemon", "garlic", "oregano", "olive-oil", "salt", "pepper"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "2", unit: "lbs" },
+      { id: "lemon", amount: "2", unit: "" },
+      { id: "oregano", amount: "2", unit: "tablespoons" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Make marinade: Whisk juice of 2 lemons, ¼ cup olive oil, 6 minced garlic cloves, 2 tablespoons dried oregano, 1 teaspoon salt, and ½ teaspoon pepper. Pour over 2 lbs chicken pieces (thighs or drumsticks) in a dish. Cover and refrigerate at least 2 hours or overnight.",
       "Preheat oven to 425°F (220°C). Remove chicken from marinade and place skin-side up in a roasting pan. Pour remaining marinade around (not over) the chicken.",
@@ -3595,6 +3894,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "35 min",
     servings: 4,
     ingredients: ["lamb", "garlic", "oregano", "cumin", "yogurt", "cucumber", "tomato", "onion", "bread", "feta-cheese", "olive-oil", "pepper", "lemon", "salt", "dill"],
+    ingredientAmounts: [
+      { id: "lamb", amount: "1", unit: "lb" },
+      { id: "oregano", amount: "1", unit: "teaspoon" },
+      { id: "cumin", amount: "1", unit: "teaspoon" },
+      { id: "yogurt", amount: "1", unit: "cup" },
+      { id: "cucumber", amount: "1", unit: "small" },
+      { id: "tomato", amount: "1", unit: "" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+      { id: "dill", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Season 1 lb ground lamb (or mix of lamb and beef) with 1 teaspoon cumin, 1 teaspoon oregano, 4 minced garlic cloves, 1 teaspoon salt, and ½ teaspoon pepper. Mix well and form into a flat rectangular loaf about 1-inch thick.",
       "Grill or pan-fry the lamb over medium-high heat for 5-6 minutes per side until cooked through and slightly charred on the outside. Let rest 5 minutes, then slice into thin strips.",
@@ -3675,6 +3984,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 6,
     ingredients: ["ground-beef", "potato", "carrot", "peas", "onion", "garlic", "butter", "milk", "beef-broth", "worcestershire-sauce", "tomato-paste", "pepper", "thyme", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "peas", amount: "1", unit: "cup" },
+      { id: "beef-broth", amount: "1", unit: "cup" },
+      { id: "worcestershire-sauce", amount: "1", unit: "teaspoon" },
+      { id: "tomato-paste", amount: "2", unit: "tablespoons" },
+      { id: "thyme", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Peel and cube 2 lbs potatoes. Boil in salted water 15-20 minutes until fork-tender. Drain and mash with 4 tablespoons butter and ½ cup warm milk until smooth. Season with salt and pepper. Set aside.",
       "While potatoes cook, heat 1 tablespoon oil in a large oven-safe skillet over medium-high heat. Add 1½ lbs ground beef, breaking into crumbles. Cook 6-8 minutes until browned. Drain excess fat.",
@@ -3754,6 +4070,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "15 min",
     servings: 2,
     ingredients: ["zucchini", "basil", "garlic", "parmesan", "pine-nuts", "olive-oil", "lemon", "salt", "walnuts", "pepper"],
+    ingredientAmounts: [
+      { id: "zucchini", amount: "4", unit: "medium" },
+      { id: "basil", amount: "2", unit: "cups" },
+      { id: "garlic", amount: "3", unit: "" },
+      { id: "olive-oil", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Make pesto first: In a food processor, combine 2 cups packed fresh basil leaves, 3 garlic cloves, ¼ cup pine nuts (or walnuts), and ½ cup grated Parmesan. Pulse until finely chopped.",
       "With processor running, slowly drizzle in ½ cup olive oil until smooth. Season with salt, pepper, and a squeeze of lemon juice. Taste and adjust seasoning.",
@@ -3797,6 +4119,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["coconut", "potato", "carrot", "bell-pepper", "onion", "garlic", "ginger", "rice", "vegetable-broth", "curry-powder", "sugar", "salt", "lime", "oil", "coconut-milk"],
+    ingredientAmounts: [
+      { id: "carrot", amount: "2", unit: "" },
+      { id: "bell-pepper", amount: "1", unit: "" },
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+      { id: "curry-powder", amount: "2", unit: "tablespoons" },
+      { id: "sugar", amount: "1", unit: "teaspoon" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Cook 1½ cups basmati rice according to package. Keep warm. Dice 2 medium potatoes, 2 carrots, and 1 bell pepper into 1-inch cubes.",
       "Heat 2 tablespoons oil in a large pot or Dutch oven over medium heat. Add 1 diced onion and cook 5 minutes until softened. Add 4 minced garlic cloves and 1 tablespoon minced fresh ginger. Stir 1 minute.",
@@ -3818,6 +4148,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["beans", "tortillas", "avocado", "tomato", "onion", "lime", "cilantro", "cumin", "cheese", "garlic-powder", "chili-powder", "salt", "corn"],
+    ingredientAmounts: [
+      { id: "avocado", amount: "1", unit: "" },
+      { id: "cumin", amount: "1", unit: "teaspoon" },
+      { id: "corn", amount: "8", unit: "small" },
+    ],
     instructions: [
       "Drain and rinse 2 cans (15 oz each) black beans. In a saucepan, heat beans with 1 teaspoon cumin, ½ teaspoon chili powder, ¼ teaspoon garlic powder, and salt to taste. Mash about half the beans with a fork for better texture.",
       "Prep toppings: Dice 2 tomatoes, thinly slice ¼ red onion, chop ¼ cup fresh cilantro. Slice 1 avocado and toss with lime juice to prevent browning.",
@@ -3836,6 +4171,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "10 min",
     servings: 4,
     ingredients: ["mozzarella", "tomato", "basil", "olive-oil", "salt", "pepper", "balsamic-vinegar"],
+    ingredientAmounts: [
+      { id: "mozzarella", amount: "8", unit: "oz" },
+    ],
     instructions: [
       "Use the best quality ingredients you can find—this simple salad relies on their flavors. Choose ripe, in-season tomatoes and fresh mozzarella (the kind packed in water, not the dry shredded type).",
       "Slice 2-3 large ripe tomatoes and 8 oz fresh mozzarella into ¼-inch thick rounds. Try to make them similar thickness for even stacking.",
@@ -3854,6 +4192,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 6,
     ingredients: ["pasta", "ricotta", "spinach", "mozzarella", "parmesan", "eggs", "garlic", "tomato-sauce", "marinara-sauce", "nutmeg", "salt"],
+    ingredientAmounts: [
+      { id: "ricotta", amount: "15", unit: "oz" },
+      { id: "spinach", amount: "10", unit: "oz" },
+      { id: "marinara-sauce", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Preheat oven to 375°F (190°C). Bring a large pot of salted water to boil. Cook 20-24 jumbo pasta shells according to package directions. Drain, rinse with cold water, and lay flat on oiled parchment to prevent sticking.",
       "Make the filling: Thaw 10 oz frozen spinach and squeeze very dry in a towel (this is crucial—wet spinach makes watery filling). Mix in a bowl with 15 oz ricotta, 1 beaten egg, ½ cup grated Parmesan, 2 minced garlic cloves, ½ teaspoon salt, and ¼ teaspoon nutmeg.",
@@ -3873,6 +4216,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "35 min",
     servings: 4,
     ingredients: ["pasta", "vodka", "tomatoes", "cream", "garlic", "onion", "parmesan", "basil", "olive-oil", "red-pepper-flakes", "salt"],
+    ingredientAmounts: [
+      { id: "pasta", amount: "1", unit: "lb" },
+      { id: "olive-oil", amount: "3", unit: "tablespoons" },
+    ],
     instructions: [
       "Bring a large pot of salted water to boil. Cook 1 lb penne pasta according to package directions until al dente. Reserve 1 cup pasta water before draining.",
       "In a large skillet, heat 3 tablespoons olive oil over medium heat. Add 1 diced onion and cook 5 minutes until soft. Add 4 minced garlic cloves and ½ teaspoon red pepper flakes, cook 1 minute.",
@@ -3914,6 +4261,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 4,
     ingredients: ["cod", "beer", "flour", "potato", "eggs", "baking-powder", "salt", "vegetable-oil", "pepper"],
+    ingredientAmounts: [
+      { id: "beer", amount: "1", unit: "cup" },
+      { id: "baking-powder", amount: "1", unit: "teaspoon" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Cut 2 lbs russet potatoes into thick fries. Soak in cold water 30 minutes. Drain and pat very dry.",
       "Make batter: Whisk 1½ cups flour, 1 teaspoon baking powder, 1 teaspoon salt. Add 1 cup cold beer, whisking until smooth. Let rest 15 minutes.",
@@ -3934,6 +4286,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["salmon", "bourbon", "honey", "soy-sauce", "garlic", "ginger", "butter", "brown-sugar", "pepper", "salt", "oil", "salmon-fillet"],
+    ingredientAmounts: [
+      { id: "salmon", amount: "4", unit: "" },
+      { id: "honey", amount: "3", unit: "tablespoons" },
+      { id: "soy-sauce", amount: "2", unit: "tablespoons" },
+      { id: "ginger", amount: "1", unit: "teaspoon" },
+      { id: "butter", amount: "1", unit: "tablespoon" },
+      { id: "brown-sugar", amount: "2", unit: "tablespoons" },
+      { id: "salmon-fillet", amount: "4", unit: "" },
+    ],
     instructions: [
       "Make glaze: In a saucepan, combine ¼ cup bourbon, 3 tablespoons honey, 2 tablespoons soy sauce, 2 tablespoons brown sugar, 2 minced garlic cloves, and 1 teaspoon grated ginger. Simmer 8-10 minutes until syrupy.",
       "Pat 4 salmon fillets dry with paper towels. Season generously with salt and pepper on both sides.",
@@ -3955,6 +4316,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["shrimp", "white-wine", "pasta", "garlic", "butter", "lemon", "parsley", "olive-oil", "red-pepper-flakes", "salt"],
+    ingredientAmounts: [
+      { id: "butter", amount: "4", unit: "tablespoons" },
+      { id: "lemon", amount: "1", unit: "" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Cook 1 lb linguine in salted boiling water until al dente. Reserve 1 cup pasta water before draining.",
       "Pat 1½ lbs large shrimp dry. Season with salt and pepper. Heat 2 tablespoons olive oil in a large skillet over high heat. Cook shrimp 1-2 minutes per side until pink. Transfer to plate.",
@@ -3975,6 +4341,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "3 hours",
     servings: 4,
     ingredients: ["beef", "red-wine", "onion", "carrot", "celery", "garlic", "tomato-paste", "beef-broth", "thyme", "rosemary", "pepper", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "red-wine", amount: "2", unit: "cups" },
+      { id: "celery", amount: "2", unit: "" },
+      { id: "garlic", amount: "4", unit: "" },
+      { id: "tomato-paste", amount: "2", unit: "tablespoons" },
+      { id: "beef-broth", amount: "2", unit: "cups" },
+      { id: "thyme", amount: "4", unit: "" },
+      { id: "rosemary", amount: "2", unit: "" },
+    ],
     instructions: [
       "Preheat oven to 325°F. Season 4 lbs bone-in short ribs generously with salt and pepper. Heat 2 tablespoons oil in a Dutch oven over high heat. Brown ribs on all sides, about 10 minutes total. Remove to plate.",
       "Add 1 diced onion, 2 diced carrots, 2 celery stalks to pot. Cook 5 minutes until softened. Add 4 garlic cloves and 2 tablespoons tomato paste, cook 1 minute.",
@@ -3997,6 +4372,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "4 hours",
     servings: 6,
     ingredients: ["beef-roast", "potato", "carrot", "onion", "celery", "garlic", "beef-broth", "tomato-paste", "thyme", "rosemary", "chuck-roast", "pepper", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "carrot", amount: "1", unit: "lb" },
+      { id: "onion", amount: "1", unit: "large" },
+      { id: "celery", amount: "4", unit: "" },
+      { id: "garlic", amount: "4", unit: "" },
+      { id: "beef-broth", amount: "2", unit: "cups" },
+      { id: "tomato-paste", amount: "2", unit: "tablespoons" },
+      { id: "thyme", amount: "4", unit: "" },
+      { id: "rosemary", amount: "2", unit: "" },
+    ],
     instructions: [
       "Season a 3-4 lb chuck roast generously with salt and pepper. Heat 2 tablespoons oil in a Dutch oven over high heat. Sear roast 4-5 minutes per side until deeply browned. Remove to plate.",
       "Add 1 large diced onion, 4 celery stalks, and 4 garlic cloves to pot. Cook 3 minutes. Add 2 tablespoons tomato paste and cook 1 minute.",
@@ -4018,6 +4403,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 15 min",
     servings: 6,
     ingredients: ["ground-beef", "onion", "eggs", "bread", "milk", "garlic", "worcestershire", "ketchup", "brown-sugar", "mustard", "pepper", "salt", "worcestershire-sauce"],
+    ingredientAmounts: [
+      { id: "ground-beef", amount: "2", unit: "lbs" },
+      { id: "bread", amount: "2", unit: "slices" },
+      { id: "worcestershire", amount: "1", unit: "tablespoon" },
+      { id: "brown-sugar", amount: "2", unit: "tablespoons" },
+      { id: "mustard", amount: "1", unit: "tablespoon" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+      { id: "worcestershire-sauce", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Preheat oven to 350°F. Soak 2 slices bread torn into pieces in ½ cup milk for 5 minutes. Mash with fork.",
       "In a large bowl, combine 2 lbs ground beef, the bread mixture, 1 beaten egg, ½ cup finely diced onion, 2 minced garlic cloves, 1 tablespoon Worcestershire sauce, 1 teaspoon salt, and ½ teaspoon pepper. Mix gently—don't overwork.",
@@ -4038,6 +4432,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 30 min",
     servings: 6,
     ingredients: ["chicken", "butter", "flour", "onion", "carrot", "celery", "peas", "cream", "chicken-broth", "thyme", "puff-pastry", "pepper", "salt", "egg"],
+    ingredientAmounts: [
+      { id: "butter", amount: "5", unit: "tablespoons" },
+      { id: "flour", amount: "5", unit: "tablespoons" },
+      { id: "peas", amount: "1", unit: "cup" },
+      { id: "chicken-broth", amount: "2", unit: "cups" },
+      { id: "thyme", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Poach 1½ lbs chicken breasts in salted water 20 minutes. Let cool, then shred into bite-sized pieces.",
       "Melt 5 tablespoons butter in a large pot over medium heat. Add 1 diced onion, 2 diced carrots, 2 diced celery stalks. Cook 8 minutes until soft.",
@@ -4058,6 +4459,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 8,
     ingredients: ["pasta", "cheese-cheddar", "cheese-gruyere", "cheese-parmesan", "butter", "flour", "milk", "cream", "mustard", "bread", "paprika", "salt", "panko-breadcrumbs"],
+    ingredientAmounts: [
+      { id: "cheese-cheddar", amount: "2", unit: "cups" },
+      { id: "cheese-gruyere", amount: "1", unit: "cup" },
+      { id: "flour", amount: "4", unit: "tablespoons" },
+      { id: "milk", amount: "3", unit: "cups" },
+      { id: "cream", amount: "1", unit: "cup" },
+      { id: "mustard", amount: "1", unit: "teaspoon" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+      { id: "panko-breadcrumbs", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Cook 1 lb elbow macaroni in salted water until just shy of al dente. Drain and set aside.",
       "Melt 4 tablespoons butter in a large pot over medium heat. Whisk in 4 tablespoons flour, cook 2 minutes. Gradually whisk in 3 cups whole milk and 1 cup cream. Simmer until thickened, about 8 minutes.",
@@ -4080,6 +4491,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["quinoa", "cucumber", "tomato", "onion-red", "olives", "feta", "chickpeas", "lemon", "olive-oil", "parsley", "red-onion", "oregano", "pepper", "garlic", "salt", "cherry-tomatoes", "feta-cheese"],
+    ingredientAmounts: [
+      { id: "quinoa", amount: "1", unit: "cup" },
+      { id: "feta", amount: "4", unit: "oz" },
+      { id: "lemon", amount: "1", unit: "" },
+      { id: "oregano", amount: "1", unit: "teaspoon" },
+      { id: "feta-cheese", amount: "4", unit: "oz" },
+    ],
     instructions: [
       "Rinse 1 cup quinoa under cold water. Combine with 2 cups water in a pot. Bring to boil, reduce heat, cover, and simmer 15 minutes until water is absorbed. Fluff with fork and let cool.",
       "Dice 1 English cucumber, 1 pint cherry tomatoes, and ¼ red onion. Drain and rinse one 15-oz can chickpeas.",
@@ -4101,6 +4519,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 2,
     ingredients: ["chicken-breast", "spinach", "avocado", "tomato", "quinoa", "olive-oil", "lemon", "garlic", "sunflower-seeds", "pepper", "salt", "cherry-tomatoes"],
+    ingredientAmounts: [
+      { id: "chicken-breast", amount: "2", unit: "" },
+      { id: "spinach", amount: "4", unit: "cups" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+      { id: "sunflower-seeds", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Marinate 2 chicken breasts in 2 tablespoons olive oil, juice of ½ lemon, 2 minced garlic cloves, salt and pepper for 15 minutes.",
       "Cook ½ cup quinoa according to package directions. Let cool slightly.",
@@ -4143,6 +4567,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "50 min",
     servings: 4,
     ingredients: ["bell-pepper", "ground-turkey", "rice", "tomatoes", "onion", "garlic", "cheese", "cumin", "oregano", "olive-oil", "salt"],
+    ingredientAmounts: [
+      { id: "bell-pepper", amount: "4", unit: "" },
+      { id: "ground-turkey", amount: "1", unit: "lb" },
+      { id: "rice", amount: "1", unit: "cup" },
+      { id: "cumin", amount: "1", unit: "teaspoon" },
+      { id: "oregano", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Preheat oven to 375°F. Cook 1 cup rice according to package directions.",
       "Cut tops off 4 bell peppers and remove seeds. Place cut-side up in a baking dish.",
@@ -4165,6 +4596,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 15 min",
     servings: 4,
     ingredients: ["chicken", "onion", "garlic", "ginger", "turmeric", "cumin", "cinnamon", "olives", "lemon", "cilantro", "olive-oil", "pepper", "salt", "chicken-broth"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "3", unit: "lbs" },
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+      { id: "turmeric", amount: "1", unit: "teaspoon" },
+      { id: "cumin", amount: "1", unit: "teaspoon" },
+      { id: "lemon", amount: "2", unit: "" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+      { id: "chicken-broth", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Season 3 lbs bone-in chicken pieces with salt, pepper, 1 teaspoon turmeric, 1 teaspoon cumin, and ½ teaspoon cinnamon.",
       "Heat 2 tablespoons olive oil in a tagine or Dutch oven over medium-high heat. Brown chicken on all sides, about 8 minutes. Remove to plate.",
@@ -4207,6 +4647,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 30 min",
     servings: 8,
     ingredients: ["eggplant", "ground-beef", "onion", "garlic", "tomatoes", "cinnamon", "oregano", "butter", "flour", "milk", "eggs", "parmesan", "olive-oil", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "eggplant", amount: "2", unit: "large" },
+      { id: "ground-beef", amount: "1", unit: "lb" },
+      { id: "garlic", amount: "4", unit: "" },
+      { id: "cinnamon", amount: "1", unit: "teaspoon" },
+      { id: "oregano", amount: "1", unit: "teaspoon" },
+      { id: "butter", amount: "4", unit: "tablespoons" },
+      { id: "flour", amount: "4", unit: "tablespoons" },
+      { id: "milk", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Slice 2 large eggplants into ½-inch rounds. Salt generously and let drain 30 minutes. Pat dry and brush with olive oil. Broil 4-5 minutes per side until golden.",
       "Make meat sauce: Brown 1 lb ground beef with 1 diced onion and 4 garlic cloves. Add one 14-oz can diced tomatoes, 1 teaspoon cinnamon, 1 teaspoon oregano, salt and pepper. Simmer 20 minutes.",
@@ -4227,6 +4677,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["ground-chicken", "garlic", "thai-chili", "basil", "soy-sauce", "fish-sauce", "oyster-sauce", "sugar", "eggs", "rice", "oil"],
+    ingredientAmounts: [
+      { id: "ground-chicken", amount: "1", unit: "lb" },
+      { id: "garlic", amount: "6", unit: "" },
+      { id: "basil", amount: "2", unit: "cups" },
+      { id: "soy-sauce", amount: "1", unit: "tablespoon" },
+      { id: "fish-sauce", amount: "1", unit: "tablespoon" },
+      { id: "oyster-sauce", amount: "2", unit: "tablespoons" },
+      { id: "sugar", amount: "1", unit: "teaspoon" },
+      { id: "rice", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Cook 2 cups jasmine rice according to package directions.",
       "Prep aromatics: Mince 6 garlic cloves and 4 Thai chilies (or to taste) together until very fine.",
@@ -4311,6 +4771,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour",
     servings: 6,
     ingredients: ["ground-beef", "potato", "onion", "carrot", "peas", "beef-broth", "tomato-paste", "thyme", "butter", "milk"],
+    ingredientAmounts: [
+      { id: "ground-beef", amount: "1.5", unit: "lbs" },
+      { id: "peas", amount: "1", unit: "cup" },
+      { id: "beef-broth", amount: "1", unit: "cup" },
+      { id: "tomato-paste", amount: "2", unit: "tablespoons" },
+      { id: "butter", amount: "4", unit: "tablespoons" },
+    ],
     instructions: [
       "Boil 2 lbs potatoes until tender. Mash with 4 tablespoons butter and ½ cup milk. Season well.",
       "Brown 1.5 lbs ground beef with 1 diced onion and 2 diced carrots. Cook 8 minutes.",
@@ -4352,6 +4819,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["quinoa", "cucumber", "tomato", "feta", "olives", "red-onion", "lemon", "olive-oil", "oregano", "pepper", "salt", "cherry-tomatoes"],
+    ingredientAmounts: [
+      { id: "quinoa", amount: "1", unit: "cup" },
+      { id: "cucumber", amount: "1", unit: "" },
+      { id: "lemon", amount: "2", unit: "" },
+      { id: "oregano", amount: "1", unit: "teaspoon" },
+      { id: "cherry-tomatoes", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Cook 1 cup quinoa according to package. Fluff and cool to room temperature.",
       "Dice 1 cucumber, 2 cups cherry tomatoes, ½ red onion, and ½ cup kalamata olives.",
@@ -4373,6 +4847,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 2,
     ingredients: ["chicken", "lettuce", "tomato", "cucumber", "avocado", "red-onion", "olive-oil", "balsamic", "mixed-greens", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "2", unit: "" },
+      { id: "olive-oil", amount: "3", unit: "tablespoons" },
+      { id: "balsamic", amount: "2", unit: "tablespoons" },
+      { id: "mixed-greens", amount: "6", unit: "cups" },
+    ],
     instructions: [
       "Season 2 chicken breasts with salt, pepper, and olive oil. Grill 6-7 minutes per side.",
       "Rest chicken 5 minutes, then slice.",
@@ -4500,6 +4980,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 4,
     ingredients: ["beef", "rice-noodles", "onion", "ginger", "star-anise", "cinnamon", "fish-sauce", "basil", "lime", "bean-sprouts", "salt", "beef-broth"],
+    ingredientAmounts: [
+      { id: "star-anise", amount: "2", unit: "" },
+      { id: "cinnamon", amount: "1", unit: "" },
+      { id: "fish-sauce", amount: "2", unit: "tablespoons" },
+      { id: "beef-broth", amount: "8", unit: "cups" },
+    ],
     instructions: [
       "Toast 1 halved onion and 3-inch ginger under broiler until charred.",
       "Simmer 8 cups beef broth with charred aromatics, 2 star anise, 1 cinnamon stick for 30 minutes.",
@@ -4521,6 +5007,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 4,
     ingredients: ["chicken", "butter", "cream", "tomatoes", "onion", "garlic", "ginger", "garam-masala", "cumin", "yogurt"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "1.5", unit: "lbs" },
+      { id: "butter", amount: "2", unit: "tablespoons" },
+      { id: "garam-masala", amount: "2", unit: "teaspoons" },
+      { id: "yogurt", amount: "1.5", unit: "lbs" },
+    ],
     instructions: [
       "Marinate 1.5 lbs chicken in yogurt, garam masala, cumin for 30 minutes.",
       "Cook chicken in hot skillet until browned. Set aside.",
@@ -4542,6 +5034,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["beef", "soy-sauce", "sesame-oil", "garlic", "ginger", "pear", "brown-sugar", "green-onion", "rice"],
+    ingredientAmounts: [
+      { id: "sesame-oil", amount: "2", unit: "tablespoons" },
+      { id: "garlic", amount: "3", unit: "" },
+      { id: "ginger", amount: "1", unit: "tablespoon" },
+      { id: "brown-sugar", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Slice 1.5 lbs ribeye very thin against the grain.",
       "Make marinade: Blend 1 Asian pear, ¼ cup soy sauce, 2 tablespoons sesame oil, 3 garlic cloves, 1 tablespoon ginger, 2 tablespoons brown sugar.",
@@ -4563,6 +5061,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 4,
     ingredients: ["ramen-noodles", "pork", "eggs", "garlic", "ginger", "soy-sauce", "miso", "green-onion", "nori", "salt"],
+    ingredientAmounts: [
+      { id: "eggs", amount: "4", unit: "" },
+      { id: "soy-sauce", amount: "2", unit: "tablespoons" },
+      { id: "miso", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Soft boil 4 eggs (6.5 minutes), peel and marinate in soy sauce and mirin.",
       "Season pork belly with salt, roast at 400°F for 30 minutes. Slice thin.",
@@ -4584,6 +5087,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "50 min",
     servings: 6,
     ingredients: ["rice", "shrimp", "chorizo", "chicken", "bell-pepper", "onion", "garlic", "saffron", "tomatoes", "peas", "chicken-broth"],
+    ingredientAmounts: [
+      { id: "rice", amount: "2", unit: "cups" },
+      { id: "shrimp", amount: "1", unit: "lb" },
+      { id: "chorizo", amount: "8", unit: "oz" },
+      { id: "chicken", amount: "1", unit: "lb" },
+      { id: "garlic", amount: "4", unit: "" },
+      { id: "peas", amount: "1", unit: "cup" },
+      { id: "chicken-broth", amount: "4", unit: "cups" },
+    ],
     instructions: [
       "Heat large paella pan or skillet. Brown 8 oz diced chorizo and 1 lb chicken pieces. Remove.",
       "Sauté 1 diced onion, 1 diced bell pepper, 4 garlic cloves.",
@@ -4605,6 +5117,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["gnocchi", "butter", "sage", "parmesan", "garlic", "lemon"],
+    ingredientAmounts: [
+      { id: "gnocchi", amount: "1", unit: "lb" },
+      { id: "butter", amount: "6", unit: "tablespoons" },
+      { id: "sage", amount: "20", unit: "" },
+    ],
     instructions: [
       "Cook 1 lb gnocchi according to package. Reserve ½ cup pasta water.",
       "Melt 6 tablespoons butter over medium heat. Continue cooking until butter turns golden brown and smells nutty, about 4 minutes.",
@@ -4629,6 +5146,18 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "3 hours",
     servings: 6,
     ingredients: ["beef-short-ribs", "red-wine", "onion", "carrot", "celery", "garlic", "tomatoes-paste", "beef-broth", "thyme", "bay-leaves", "tomato-paste", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "beef-short-ribs", amount: "4", unit: "lbs" },
+      { id: "red-wine", amount: "2", unit: "cups" },
+      { id: "carrot", amount: "2", unit: "" },
+      { id: "celery", amount: "3", unit: "" },
+      { id: "garlic", amount: "6", unit: "" },
+      { id: "tomatoes-paste", amount: "3", unit: "tablespoons" },
+      { id: "beef-broth", amount: "2", unit: "cups" },
+      { id: "thyme", amount: "4", unit: "" },
+      { id: "bay-leaves", amount: "2", unit: "" },
+      { id: "tomato-paste", amount: "3", unit: "tablespoons" },
+    ],
     instructions: [
       "Season 4 lbs short ribs with salt and pepper. Sear in batches until deeply browned on all sides, about 3-4 minutes per side. Remove and set aside.",
       "In same pot, sauté 2 diced onions, 2 carrots, 3 celery stalks until softened, about 8 minutes.",
@@ -4675,6 +5204,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 8,
     ingredients: ["chicken", "egg-noodles", "carrot", "celery", "onion", "garlic", "chicken-broth", "thyme", "bay-leaves", "parsley", "olive-oil", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "1.5", unit: "lbs" },
+      { id: "egg-noodles", amount: "8", unit: "oz" },
+      { id: "carrot", amount: "3", unit: "" },
+      { id: "celery", amount: "4", unit: "" },
+      { id: "chicken-broth", amount: "12", unit: "cups" },
+      { id: "thyme", amount: "4", unit: "" },
+      { id: "bay-leaves", amount: "2", unit: "" },
+      { id: "olive-oil", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "In large pot, sauté 1 diced onion, 3 carrots, and 4 celery stalks in 2 tablespoons olive oil until softened, 5-6 minutes.",
       "Add 4 minced garlic cloves, cook 1 minute until fragrant.",
@@ -4699,6 +5238,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "50 min",
     servings: 6,
     ingredients: ["chicken", "flour", "baking-powder", "butter", "milk", "carrot", "celery", "onion", "chicken-broth", "cream", "pepper", "thyme", "salt"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "2", unit: "cups" },
+      { id: "flour", amount: "2", unit: "cups" },
+      { id: "baking-powder", amount: "1", unit: "tablespoon" },
+      { id: "butter", amount: "3", unit: "tablespoons" },
+      { id: "chicken-broth", amount: "8", unit: "cups" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "In large pot, sauté diced onion, carrots, celery in butter until soft, 8 minutes.",
       "Add 8 cups chicken broth, bring to simmer. Add 2 cups shredded cooked chicken.",
@@ -4721,6 +5268,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "40 min",
     servings: 8,
     ingredients: ["ground-beef", "italian-sausage", "lasagna-noodles", "tomatoes-crushed", "onion", "garlic", "beef-broth", "ricotta", "mozzarella", "parmesan", "basil", "italian-seasoning", "nutmeg"],
+    ingredientAmounts: [
+      { id: "ground-beef", amount: "1", unit: "lb" },
+      { id: "italian-sausage", amount: "1", unit: "lb" },
+      { id: "lasagna-noodles", amount: "12", unit: "" },
+      { id: "tomatoes-crushed", amount: "28", unit: "oz" },
+      { id: "garlic", amount: "6", unit: "" },
+      { id: "beef-broth", amount: "6", unit: "cups" },
+      { id: "ricotta", amount: "1", unit: "cup" },
+      { id: "italian-seasoning", amount: "2", unit: "teaspoons" },
+    ],
     instructions: [
       "Brown 1 lb ground beef and 1 lb Italian sausage in large pot. Drain excess fat.",
       "Add 1 diced onion, cook 5 minutes. Add 6 garlic cloves, cook 1 minute.",
@@ -4744,6 +5301,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "35 min",
     servings: 6,
     ingredients: ["ground-pork", "ground-beef", "breadcrumbs", "parmesan", "eggs", "escarole", "orzo", "chicken-broth", "garlic", "onion", "spinach", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "escarole", amount: "4", unit: "cups" },
+      { id: "orzo", amount: "1", unit: "cup" },
+      { id: "chicken-broth", amount: "10", unit: "cups" },
+    ],
     instructions: [
       "Make meatballs: Mix ½ lb each ground pork and beef, ¼ cup breadcrumbs, 1 egg, ¼ cup parmesan, 2 minced garlic cloves. Form into 1-inch balls.",
       "Bring 10 cups chicken broth to boil with 1 diced onion.",
@@ -4767,6 +5329,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["pizza-dough", "tomatoes-sauce", "cheese-mozzarella", "basil", "olive-oil", "garlic", "tomato-sauce"],
+    ingredientAmounts: [
+      { id: "pizza-dough", amount: "1", unit: "lb" },
+      { id: "cheese-mozzarella", amount: "8", unit: "oz" },
+    ],
     instructions: [
       "Preheat oven to 500°F with pizza stone or inverted baking sheet inside.",
       "Stretch 1 lb pizza dough into 14-inch round on floured surface.",
@@ -4790,6 +5356,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 4,
     ingredients: ["pizza-dough", "tomatoes-sauce", "cheese-mozzarella", "pepperoni", "italian-sausage", "bacon", "olive-oil"],
+    ingredientAmounts: [
+      { id: "italian-sausage", amount: "4", unit: "oz" },
+    ],
     instructions: [
       "Preheat oven to 500°F with pizza stone inside.",
       "Cook 4 strips bacon until crispy. Crumble. Brown 4 oz Italian sausage, crumble.",
@@ -4834,6 +5403,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "50 min",
     servings: 6,
     ingredients: ["chicken", "cream-of-mushroom", "sour-cream", "chicken-broth", "broccoli", "rice", "cheese-cheddar", "onion", "cheddar-cheese"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "2", unit: "cups" },
+      { id: "broccoli", amount: "3", unit: "cups" },
+      { id: "rice", amount: "1.5", unit: "cups" },
+      { id: "cheese-cheddar", amount: "1.5", unit: "cups" },
+      { id: "cheddar-cheese", amount: "1.5", unit: "cups" },
+    ],
     instructions: [
       "Preheat oven to 375°F. Cook 1.5 cups rice according to package.",
       "Mix condensed soup, ½ cup sour cream, ½ cup broth, and seasonings.",
@@ -4856,6 +5432,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 9,
     ingredients: ["cornmeal", "flour", "sugar", "butter", "eggs", "milk", "baking-powder", "honey", "salt"],
+    ingredientAmounts: [
+      { id: "cornmeal", amount: "1", unit: "cup" },
+      { id: "flour", amount: "1", unit: "cup" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "milk", amount: "1", unit: "cup" },
+      { id: "baking-powder", amount: "1", unit: "tablespoon" },
+      { id: "honey", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Preheat oven to 400°F. Grease 9x9 baking pan or cast iron skillet.",
       "Mix 1 cup cornmeal, 1 cup flour, ⅓ cup sugar, 1 tablespoon baking powder, ½ teaspoon salt.",
@@ -4878,6 +5462,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 12,
     ingredients: ["russet-potato", "onion", "eggs", "flour", "salt", "vegetable-oil", "sour-cream", "applesauce"],
+    ingredientAmounts: [
+      { id: "onion", amount: "1", unit: "" },
+      { id: "flour", amount: "2", unit: "tablespoons" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Grate 2 lbs potatoes and 1 onion. Place in kitchen towel, squeeze out ALL moisture. This is crucial for crispy latkes!",
       "Mix grated potatoes and onion with 2 beaten eggs, 2 tablespoons flour, 1 teaspoon salt.",
@@ -4925,6 +5514,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 2,
     ingredients: ["chicken-breast", "lettuce", "tomato", "cucumber", "avocado", "eggs", "olive-oil", "lemon", "dijon", "honey", "garlic-powder", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "chicken-breast", amount: "2", unit: "" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "olive-oil", amount: "3", unit: "tablespoons" },
+      { id: "dijon", amount: "1", unit: "teaspoon" },
+      { id: "honey", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Season 2 chicken breasts with salt, pepper, garlic powder. Grill 6-7 minutes per side.",
       "While chicken rests, hard boil 2 eggs (10 minutes), peel and quarter.",
@@ -4948,6 +5544,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 6,
     ingredients: ["ground-beef", "ground-pork", "breadcrumbs", "parmesan", "eggs", "garlic", "pasta-spaghetti", "tomatoes-crushed", "basil", "onion", "italian-seasoning", "olive-oil", "pepper", "sugar", "salt"],
+    ingredientAmounts: [
+      { id: "ground-beef", amount: "1", unit: "lb" },
+      { id: "eggs", amount: "1", unit: "" },
+      { id: "garlic", amount: "3", unit: "" },
+      { id: "tomatoes-crushed", amount: "28", unit: "oz" },
+      { id: "italian-seasoning", amount: "1", unit: "teaspoon" },
+      { id: "sugar", amount: "2", unit: "teaspoons" },
+    ],
     instructions: [
       "Make meatballs: Mix 1 lb ground beef, ½ lb ground pork, ½ cup breadcrumbs, ½ cup parmesan, 1 egg, 3 garlic cloves, 1 teaspoon Italian seasoning, salt and pepper.",
       "Form into 2-inch balls. Brown in batches in olive oil, about 3 minutes per side. Set aside.",
@@ -4971,6 +5575,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "15 min",
     servings: 4,
     ingredients: ["rice", "chicken", "eggs", "peas", "carrot", "green-onion", "soy-sauce", "sesame-oil", "garlic", "ginger"],
+    ingredientAmounts: [
+      { id: "rice", amount: "4", unit: "cups" },
+      { id: "chicken", amount: "1", unit: "cup" },
+      { id: "eggs", amount: "3", unit: "" },
+      { id: "soy-sauce", amount: "3", unit: "tablespoons" },
+      { id: "sesame-oil", amount: "1", unit: "teaspoon" },
+      { id: "garlic", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Use day-old cold rice—fresh rice gets mushy. About 4 cups cooked rice.",
       "Heat wok or large skillet very hot. Scramble 3 eggs, set aside.",
@@ -5046,6 +5658,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 24,
     ingredients: ["flour", "butter", "sugar-brown", "sugar-white", "eggs", "vanilla-extract", "baking-soda", "chocolate-chips-semi", "brown-sugar", "salt"],
+    ingredientAmounts: [
+      { id: "butter", amount: "1", unit: "cup" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "vanilla-extract", amount: "2", unit: "teaspoons" },
+      { id: "baking-soda", amount: "1", unit: "teaspoon" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Beat 1 cup softened butter with ¾ cup each white and brown sugar until fluffy, 3-4 minutes.",
       "Beat in 2 eggs and 2 teaspoons vanilla extract until combined.",
@@ -5073,6 +5692,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "35 min",
     servings: 16,
     ingredients: ["butter", "sugar-white", "cocoa-powder", "eggs", "vanilla-extract", "flour", "salt", "chocolate-chips"],
+    ingredientAmounts: [
+      { id: "butter", amount: "1", unit: "cup" },
+      { id: "eggs", amount: "4", unit: "" },
+      { id: "flour", amount: "1", unit: "cup" },
+      { id: "chocolate-chips", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Preheat oven to 350°F. Line 9x9 pan with parchment, leaving overhang.",
       "Melt 1 cup butter. Whisk in 2 cups sugar and ¾ cup cocoa powder until smooth.",
@@ -5100,6 +5725,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min + chill",
     servings: 12,
     ingredients: ["mascarpone", "eggs", "sugar-white", "espresso", "kahlua", "ladyfingers", "cocoa-powder", "cream"],
+    ingredientAmounts: [
+      { id: "mascarpone", amount: "1", unit: "lb" },
+      { id: "eggs", amount: "4", unit: "" },
+      { id: "espresso", amount: "2", unit: "cups" },
+      { id: "kahlua", amount: "2", unit: "tablespoons" },
+    ],
     instructions: [
       "Separate 4 eggs. Beat yolks with ¾ cup sugar until pale and thick, 3-4 minutes.",
       "Add 1 lb mascarpone, beat until smooth. Fold in ¼ cup Kahlúa.",
@@ -5128,6 +5759,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "60 min",
     servings: 16,
     ingredients: ["yellow-cake-mix", "vanilla-pudding", "eggs", "vegetable-oil", "rum", "butter", "sugar-white", "water", "pecans", "flour"],
+    ingredientAmounts: [
+      { id: "eggs", amount: "4", unit: "" },
+      { id: "pecans", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Preheat oven to 325°F. Grease and flour bundt pan well.",
       "Mix cake mix, instant pudding mix, 4 eggs, ½ cup oil, ½ cup rum, ½ cup water. Beat 2 minutes.",
@@ -5156,6 +5791,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 24,
     ingredients: ["saltine-crackers", "butter", "sugar-brown", "chocolate-chips", "sea-salt", "brown-sugar"],
+    ingredientAmounts: [
+      { id: "butter", amount: "1", unit: "cup" },
+      { id: "sugar-brown", amount: "1", unit: "cup" },
+      { id: "chocolate-chips", amount: "2", unit: "cups" },
+      { id: "brown-sugar", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Preheat oven to 400°F. Line baking sheet with foil, then parchment. Arrange saltines in single layer.",
       "Bring 1 cup butter and 1 cup brown sugar to boil, stirring constantly. Boil 3 minutes.",
@@ -5184,6 +5825,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 24,
     ingredients: ["flour", "sugar-white", "butter", "eggs", "almonds", "almond-extract", "baking-powder", "lemon"],
+    ingredientAmounts: [
+      { id: "flour", amount: "2", unit: "cups" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "almond-extract", amount: "1", unit: "teaspoon" },
+      { id: "baking-powder", amount: "2", unit: "teaspoons" },
+      { id: "lemon", amount: "1", unit: "" },
+    ],
     instructions: [
       "Preheat oven to 325°F. Mix 2 cups flour, ¾ cup sugar, 2 teaspoons baking powder.",
       "Beat in ¼ cup softened butter, 2 eggs, 1 teaspoon almond extract, zest of 1 lemon.",
@@ -5212,6 +5860,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "15 min + chill",
     servings: 30,
     ingredients: ["chocolate-chips", "sprinkles", "nuts", "dried-cranberries", "candy-canes"],
+    ingredientAmounts: [
+      { id: "chocolate-chips", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Melt 2 cups chocolate chips in microwave in 30-second bursts, stirring between, until smooth.",
       "Line baking sheets with parchment paper.",
@@ -5237,6 +5888,19 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 24,
     ingredients: ["flour", "butter", "sugar-brown", "molasses", "eggs", "ginger", "cinnamon", "nutmeg", "baking-soda", "brown-sugar", "cream", "salt"],
+    ingredientAmounts: [
+      { id: "flour", amount: "3", unit: "cups" },
+      { id: "butter", amount: "0.75", unit: "cup" },
+      { id: "sugar-brown", amount: "0.75", unit: "cup" },
+      { id: "molasses", amount: "0.5", unit: "cup" },
+      { id: "eggs", amount: "1", unit: "" },
+      { id: "ginger", amount: "1", unit: "tbsp" },
+      { id: "cinnamon", amount: "1", unit: "tsp" },
+      { id: "nutmeg", amount: "0.5", unit: "tsp" },
+      { id: "baking-soda", amount: "1", unit: "tsp" },
+      { id: "brown-sugar", amount: "0.75", unit: "cup" },
+      { id: "salt", amount: "0.25", unit: "tsp" },
+    ],
     instructions: [
       "Cream 3/4 cup softened butter with 3/4 cup brown sugar until fluffy.",
       "Beat in 1/2 cup molasses and 1 egg until combined.",
@@ -5265,6 +5929,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["bread", "eggs", "eggnog", "cinnamon", "nutmeg", "butter", "maple-syrup", "vanilla", "berries", "banana"],
+    ingredientAmounts: [
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "eggnog", amount: "1", unit: "cup" },
+      { id: "cinnamon", amount: "0.5", unit: "tsp" },
+      { id: "nutmeg", amount: "0.25", unit: "tsp" },
+      { id: "vanilla", amount: "1", unit: "tsp" },
+    ],
     instructions: [
       "Whisk together 1 cup eggnog, 2 eggs, 1 tsp vanilla, 1/2 tsp cinnamon, and 1/4 tsp nutmeg in a shallow bowl.",
       "Heat butter in a large skillet or griddle over medium heat.",
@@ -5293,6 +5964,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "3 hours",
     servings: 12,
     ingredients: ["ham", "cranberry-sauce", "sugar-brown", "mustard-dijon", "orange", "cloves", "dijon-mustard", "brown-sugar"],
+    ingredientAmounts: [
+      { id: "cranberry-sauce", amount: "1", unit: "can" },
+      { id: "sugar-brown", amount: "0.5", unit: "cup" },
+      { id: "mustard-dijon", amount: "2", unit: "tbsp" },
+      { id: "orange", amount: "1", unit: "" },
+      { id: "dijon-mustard", amount: "2", unit: "tbsp" },
+      { id: "brown-sugar", amount: "0.5", unit: "cup" },
+    ],
     instructions: [
       "Preheat oven to 325°F. Place spiral-cut ham in roasting pan, cut-side down. Cover with foil.",
       "Bake 10-12 minutes per pound until internal temp reaches 140°F.",
@@ -5315,6 +5994,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min + chill",
     servings: 24,
     ingredients: ["chocolate-dark", "chocolate-chips", "peppermint-extract", "candy-canes"],
+    ingredientAmounts: [
+      { id: "chocolate-dark", amount: "12", unit: "oz" },
+      { id: "chocolate-chips", amount: "12", unit: "oz" },
+      { id: "peppermint-extract", amount: "0.5", unit: "tsp" },
+      { id: "candy-canes", amount: "6", unit: "" },
+    ],
     instructions: [
       "Line a baking sheet with parchment paper.",
       "Melt 12 oz dark chocolate and spread evenly on prepared sheet. Refrigerate until set, about 15 minutes.",
@@ -5343,6 +6028,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour",
     servings: 10,
     ingredients: ["bread", "butter", "onion", "celery", "sage", "thyme", "rosemary", "chicken-broth", "eggs"],
+    ingredientAmounts: [
+      { id: "butter", amount: "0.5", unit: "cup" },
+      { id: "onion", amount: "2", unit: "cups" },
+      { id: "celery", amount: "1", unit: "cup" },
+      { id: "sage", amount: "2", unit: "tbsp" },
+      { id: "thyme", amount: "1", unit: "tbsp" },
+      { id: "rosemary", amount: "1", unit: "tbsp" },
+      { id: "chicken-broth", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Cut 1 loaf of bread into 1-inch cubes. Spread on baking sheets and let dry overnight, or toast at 250°F for 1 hour.",
       "Melt 1/2 cup butter in large skillet. Sauté 2 cups diced onion and 1 cup diced celery until soft, about 8 minutes.",
@@ -5402,6 +6096,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "4 hours",
     servings: 8,
     ingredients: ["pork", "apple-cider", "onion", "apple", "cinnamon", "cloves", "thyme", "chicken-broth", "pepper", "salt", "pork-shoulder"],
+    ingredientAmounts: [
+      { id: "pork", amount: "4", unit: "lb" },
+      { id: "apple-cider", amount: "2", unit: "cups" },
+      { id: "apple", amount: "2", unit: "cups" },
+      { id: "cinnamon", amount: "2", unit: "" },
+      { id: "cloves", amount: "4", unit: "" },
+      { id: "pork-shoulder", amount: "4", unit: "lb" },
+    ],
     instructions: [
       "Season 4 lb pork shoulder generously with salt and pepper. Sear in Dutch oven until browned on all sides.",
       "Remove pork. Sauté 2 sliced onions and 2 sliced apples until softened.",
@@ -5424,6 +6126,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 8,
     ingredients: ["flour", "butter", "sugar-white", "cream", "eggs", "dried-cranberries", "orange", "baking-powder", "salt"],
+    ingredientAmounts: [
+      { id: "flour", amount: "2", unit: "cups" },
+      { id: "butter", amount: "6", unit: "tbsp" },
+      { id: "cream", amount: "0.5", unit: "cup" },
+      { id: "eggs", amount: "1", unit: "" },
+      { id: "dried-cranberries", amount: "0.75", unit: "cup" },
+      { id: "orange", amount: "1", unit: "" },
+      { id: "baking-powder", amount: "1", unit: "tbsp" },
+      { id: "salt", amount: "0.5", unit: "tsp" },
+    ],
     instructions: [
       "Whisk 2 cups flour, 1/3 cup sugar, 1 tbsp baking powder, and 1/2 tsp salt.",
       "Cut in 6 tbsp cold butter until mixture resembles coarse crumbs.",
@@ -5452,6 +6164,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "25 min",
     servings: 24,
     ingredients: ["flour", "sugar-white", "butter", "eggs", "milk", "baking-powder", "vanilla-extract", "cinnamon", "vegetable-oil", "salt"],
+    ingredientAmounts: [
+      { id: "flour", amount: "2", unit: "cups" },
+      { id: "eggs", amount: "1", unit: "" },
+      { id: "baking-powder", amount: "2", unit: "teaspoons" },
+      { id: "cinnamon", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Mix 2 cups flour, ½ cup sugar, 2 teaspoons baking powder, ¼ teaspoon salt, ½ teaspoon cinnamon.",
       "Add ¼ cup melted butter, 1 egg, ¾ cup milk, 1 teaspoon vanilla. Mix until just combined.",
@@ -5479,6 +6197,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 12,
     ingredients: ["biscuit-dough", "sugar-white", "sugar-brown", "butter", "cinnamon", "brown-sugar"],
+    ingredientAmounts: [
+      { id: "biscuit-dough", amount: "2", unit: "cans" },
+      { id: "sugar-white", amount: "1", unit: "cup" },
+      { id: "sugar-brown", amount: "1", unit: "cup" },
+      { id: "butter", amount: "1", unit: "cup" },
+      { id: "cinnamon", amount: "2", unit: "teaspoons" },
+      { id: "brown-sugar", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Preheat oven to 350°F. Generously grease bundt pan.",
       "Cut 2 cans refrigerated biscuit dough into quarters (32 pieces total).",
@@ -5507,6 +6233,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "2.5 hours",
     servings: 12,
     ingredients: ["flour", "yeast", "milk", "butter", "sugar-white", "sugar-brown", "eggs", "cinnamon", "cream-cheese", "powdered-sugar", "brown-sugar", "vanilla", "salt"],
+    ingredientAmounts: [
+      { id: "butter", amount: "3", unit: "tablespoons" },
+      { id: "eggs", amount: "1", unit: "" },
+      { id: "cinnamon", amount: "2", unit: "tablespoons" },
+      { id: "cream-cheese", amount: "4", unit: "oz" },
+      { id: "powdered-sugar", amount: "1", unit: "cup" },
+      { id: "vanilla", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Warm ¾ cup milk to 110°F. Dissolve 2¼ teaspoons yeast and 1 tablespoon sugar. Let foam 5 minutes.",
       "Mix 3½ cups flour, ½ cup sugar, ½ teaspoon salt. Add yeast mixture, 1 egg, ¼ cup soft butter. Knead 8 minutes until smooth.",
@@ -5535,6 +6269,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 16,
     ingredients: ["flour", "sugar-white", "butter", "eggs", "milk", "vanilla-extract", "baking-powder", "powdered-sugar", "sour-cream", "salt"],
+    ingredientAmounts: [
+      { id: "flour", amount: "3", unit: "cups" },
+      { id: "butter", amount: "1", unit: "cup" },
+      { id: "eggs", amount: "4", unit: "" },
+      { id: "milk", amount: "1", unit: "cup" },
+      { id: "vanilla-extract", amount: "2", unit: "teaspoons" },
+      { id: "baking-powder", amount: "1", unit: "tablespoon" },
+      { id: "powdered-sugar", amount: "4", unit: "cups" },
+    ],
     instructions: [
       "Preheat oven to 350°F. Grease and flour two 9-inch round cake pans.",
       "Cream 1 cup softened butter with 2 cups sugar until light and fluffy, about 3-4 minutes.",
@@ -5566,6 +6309,17 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "50 min",
     servings: 16,
     ingredients: ["flour", "sugar-white", "cocoa-powder", "butter", "eggs", "buttermilk", "coffee", "baking-soda", "chocolate-chips", "cream", "vanilla", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "flour", amount: "2", unit: "cups" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "buttermilk", amount: "1", unit: "cup" },
+      { id: "coffee", amount: "1", unit: "cup" },
+      { id: "baking-soda", amount: "2", unit: "teaspoons" },
+      { id: "chocolate-chips", amount: "2", unit: "cups" },
+      { id: "cream", amount: "1", unit: "cup" },
+      { id: "vanilla", amount: "2", unit: "teaspoons" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Preheat oven to 350°F. Grease two 9-inch pans, line with parchment.",
       "Mix 2 cups flour, 2 cups sugar, ¾ cup cocoa, 2 teaspoons baking soda, 1 teaspoon salt.",
@@ -5593,6 +6347,19 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "55 min",
     servings: 16,
     ingredients: ["carrots", "flour", "sugar-white", "sugar-brown", "eggs", "vegetable-oil", "cinnamon", "cream-cheese", "butter", "powdered-sugar", "walnuts", "brown-sugar", "baking-soda", "vanilla", "salt"],
+    ingredientAmounts: [
+      { id: "carrots", amount: "3", unit: "cups" },
+      { id: "flour", amount: "2", unit: "cups" },
+      { id: "eggs", amount: "4", unit: "" },
+      { id: "cinnamon", amount: "2", unit: "teaspoons" },
+      { id: "cream-cheese", amount: "16", unit: "oz" },
+      { id: "butter", amount: "1", unit: "cup" },
+      { id: "powdered-sugar", amount: "4", unit: "cups" },
+      { id: "walnuts", amount: "1", unit: "cup" },
+      { id: "baking-soda", amount: "2", unit: "teaspoons" },
+      { id: "vanilla", amount: "2", unit: "teaspoons" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Preheat oven to 350°F. Grease two 9-inch round pans.",
       "Grate 3 cups carrots (about 4 large). Mix 2 cups flour, 2 teaspoons baking soda, 2 teaspoons cinnamon, 1 teaspoon salt.",
@@ -5657,6 +6424,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "3 hours",
     servings: 16,
     ingredients: ["flour", "yeast", "water", "salt", "sugar-white"],
+    ingredientAmounts: [
+      { id: "flour", amount: "4", unit: "cups" },
+      { id: "salt", amount: "2", unit: "teaspoons" },
+    ],
     instructions: [
       "Dissolve 2¼ teaspoons yeast and 1 teaspoon sugar in 1½ cups warm water (110°F). Let foam 5-10 minutes.",
       "Mix 4 cups bread flour with 2 teaspoons salt. Add yeast mixture. Stir until shaggy dough forms.",
@@ -5681,6 +6452,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "2.5 hours",
     servings: 12,
     ingredients: ["flour", "yeast", "milk", "butter", "sugar-white", "salt", "eggs"],
+    ingredientAmounts: [
+      { id: "flour", amount: "3", unit: "cups" },
+      { id: "milk", amount: "1", unit: "cup" },
+      { id: "butter", amount: "3", unit: "tablespoons" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+      { id: "eggs", amount: "1", unit: "" },
+    ],
     instructions: [
       "Warm 1 cup milk to 110°F. Dissolve 2¼ teaspoons yeast and 2 tablespoons sugar. Let foam 5 minutes.",
       "Mix 3 cups flour, 1 teaspoon salt. Add yeast mixture, 3 tablespoons soft butter, 1 egg. Mix until dough forms.",
@@ -5705,6 +6483,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour",
     servings: 4,
     ingredients: ["flour", "eggs", "olive-oil", "salt"],
+    ingredientAmounts: [
+      { id: "flour", amount: "2", unit: "cups" },
+      { id: "eggs", amount: "3", unit: "" },
+      { id: "olive-oil", amount: "1", unit: "tablespoon" },
+    ],
     instructions: [
       "Mound 2 cups flour on clean surface. Make well in center.",
       "Add 3 eggs, 1 tablespoon olive oil, ½ teaspoon salt to well.",
@@ -5753,6 +6536,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "2.5 hours",
     servings: 15,
     ingredients: ["flour", "yeast", "milk", "butter", "sugar-white", "eggs", "salt"],
+    ingredientAmounts: [
+      { id: "eggs", amount: "1", unit: "" },
+      { id: "salt", amount: "1", unit: "teaspoon" },
+    ],
     instructions: [
       "Warm ¾ cup milk to 110°F. Dissolve 2¼ teaspoons yeast and 3 tablespoons sugar. Let foam 5 minutes.",
       "Mix 3½ cups flour, 1 teaspoon salt. Add yeast mixture, ¼ cup soft butter, 1 egg.",
@@ -5778,6 +6565,14 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 4,
     ingredients: ["chicken", "flour", "cornstarch", "eggs", "soy-sauce", "ginger", "garlic", "honey", "sesame-seeds", "gochujang", "pepper", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "2", unit: "lbs" },
+      { id: "flour", amount: "1", unit: "cup" },
+      { id: "soy-sauce", amount: "1", unit: "tbsp" },
+      { id: "ginger", amount: "1", unit: "tbsp" },
+      { id: "honey", amount: "3", unit: "tbsp" },
+      { id: "gochujang", amount: "2", unit: "tbsp" },
+    ],
     instructions: [
       "Cut 2 lbs chicken into pieces. Season with salt, pepper, 1 tbsp soy sauce, and 1 tbsp minced ginger. Marinate 30 minutes.",
       "Mix 1 cup flour, ½ cup cornstarch. Dip chicken in beaten eggs, then dredge in flour mixture.",
@@ -5800,6 +6595,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "3 hours",
     servings: 8,
     ingredients: ["beans", "pork", "sausage-italian", "beef", "onion", "garlic", "bay-leaf", "orange", "rice", "bay-leaves", "pepper", "salt", "pork-shoulder"],
+    ingredientAmounts: [
+      { id: "beans", amount: "1", unit: "lb" },
+      { id: "pork", amount: "1", unit: "lb" },
+      { id: "bay-leaves", amount: "2", unit: "" },
+      { id: "pork-shoulder", amount: "1", unit: "lb" },
+    ],
     instructions: [
       "Soak 1 lb black beans overnight. Drain and add to large pot with 8 cups water.",
       "Add 1 lb pork shoulder cubed, ½ lb smoked sausage sliced, ½ lb beef stew meat.",
@@ -5821,6 +6622,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour",
     servings: 6,
     ingredients: ["chicken", "potato", "carrot", "onion", "garlic", "curry-powder", "rice", "apple", "butter", "flour", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "1.5", unit: "lbs" },
+    ],
     instructions: [
       "Cut 1.5 lbs chicken into cubes. Season with salt. Brown in pot with oil, set aside.",
       "Sauté 2 diced onions until deeply caramelized, about 15 minutes.",
@@ -5843,6 +6647,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["beef", "parsley", "oregano", "garlic", "olive-oil", "red-pepper-flakes", "vinegar", "salt"],
+    ingredientAmounts: [
+      { id: "parsley", amount: "1", unit: "cup" },
+      { id: "oregano", amount: "2", unit: "tbsp" },
+      { id: "garlic", amount: "4", unit: "" },
+      { id: "vinegar", amount: "2", unit: "tbsp" },
+    ],
     instructions: [
       "Make chimichurri: blend 1 cup parsley, 4 garlic cloves, 2 tbsp oregano, ¼ cup olive oil, 2 tbsp red wine vinegar, ½ tsp red pepper flakes.",
       "Season 2 lbs ribeye or sirloin steaks generously with salt and pepper.",
@@ -5864,6 +6674,11 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["ground-chicken", "lime", "fish-sauce", "chili-powder", "onion", "mint", "cilantro", "lettuce", "rice", "chili-flakes", "shallots"],
+    ingredientAmounts: [
+      { id: "ground-chicken", amount: "1", unit: "lb" },
+      { id: "fish-sauce", amount: "2", unit: "tbsp" },
+      { id: "rice", amount: "2", unit: "tbsp" },
+    ],
     instructions: [
       "Toast 2 tbsp uncooked rice in dry pan until golden. Grind to powder in spice grinder.",
       "Brown 1 lb ground chicken in skillet, breaking into fine crumbles. Drain any excess fat.",
@@ -5886,6 +6701,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["lamb", "onion", "garlic", "cumin", "parsley", "yogurt", "cucumber", "bread", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "lamb", amount: "1", unit: "lb" },
+      { id: "onion", amount: "1", unit: "" },
+      { id: "cumin", amount: "1", unit: "tsp" },
+      { id: "yogurt", amount: "1", unit: "cup" },
+    ],
     instructions: [
       "Grate 1 onion and squeeze out liquid. Mix with 1 lb ground lamb, 2 minced garlic cloves, 1 tsp cumin, ¼ cup chopped parsley, salt and pepper.",
       "Knead mixture for 2 minutes until well combined. Shape into oval patties or around skewers.",
@@ -5908,6 +6729,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["fish", "lime", "onion", "cilantro", "chili-powder", "corn", "sweet-potato", "pepper", "salt"],
+    ingredientAmounts: [
+      { id: "fish", amount: "1", unit: "lb" },
+    ],
     instructions: [
       "Cut 1 lb fresh white fish into ½-inch cubes. Must be sashimi-grade fresh.",
       "Thinly slice 1 red onion. Soak in ice water 10 minutes to mellow. Drain.",
@@ -5929,6 +6753,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1.5 hours",
     servings: 6,
     ingredients: ["chicken", "allspice", "thyme", "garlic", "onion", "ginger", "lime", "hot-sauce", "soy-sauce"],
+    ingredientAmounts: [
+      { id: "chicken", amount: "3", unit: "lbs" },
+      { id: "allspice", amount: "2", unit: "tbsp" },
+      { id: "thyme", amount: "2", unit: "tbsp" },
+      { id: "garlic", amount: "6", unit: "" },
+      { id: "onion", amount: "1", unit: "" },
+      { id: "ginger", amount: "1", unit: "tbsp" },
+      { id: "lime", amount: "2", unit: "" },
+    ],
     instructions: [
       "Blend jerk marinade: 1 onion, 6 garlic cloves, 2 tbsp allspice, 2 tbsp thyme, 1 tbsp ginger, 2 scotch bonnets (or habaneros), ¼ cup soy sauce, juice of 2 limes.",
       "Score 3 lbs chicken pieces deeply. Coat thoroughly with marinade. Refrigerate 4-24 hours.",
@@ -5950,6 +6783,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 6,
     ingredients: ["eggs", "potato", "onion", "olive-oil", "salt"],
+    ingredientAmounts: [
+      { id: "eggs", amount: "8", unit: "" },
+      { id: "onion", amount: "1", unit: "large" },
+      { id: "olive-oil", amount: "1", unit: "cup" },
+      { id: "salt", amount: "1", unit: "tsp" },
+    ],
     instructions: [
       "Thinly slice 1.5 lbs potatoes and 1 large onion. Heat 1 cup olive oil in 10-inch non-stick pan.",
       "Cook potatoes and onions over medium-low heat 25-30 minutes, stirring occasionally. They should be very tender, not crispy.",
@@ -5972,6 +6811,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 4,
     ingredients: ["lentils", "onion", "tomato", "garlic", "ginger", "cumin", "turmeric", "coriander", "butter", "cilantro", "chili-powder", "salt"],
+    ingredientAmounts: [
+      { id: "lentils", amount: "1", unit: "cup" },
+      { id: "ginger", amount: "1", unit: "tbsp" },
+      { id: "cumin", amount: "1", unit: "tsp" },
+      { id: "coriander", amount: "1", unit: "tsp" },
+      { id: "butter", amount: "3", unit: "tbsp" },
+    ],
     instructions: [
       "Rinse 1 cup yellow lentils. Boil with 3 cups water, ½ tsp turmeric until very soft, about 25 minutes. Mash lightly.",
       "For tadka: heat 3 tbsp butter/ghee. Add 1 tsp cumin seeds until they sizzle.",
@@ -5995,6 +6841,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 2,
     ingredients: ["tuna-steak", "rice", "avocado", "cucumber", "soy-sauce", "sesame-oil", "sesame-seeds", "edamame", "mayo", "rice-vinegar"],
+    ingredientAmounts: [
+      { id: "avocado", amount: "1", unit: "" },
+      { id: "cucumber", amount: "1", unit: "" },
+      { id: "soy-sauce", amount: "2", unit: "tbsp" },
+      { id: "sesame-oil", amount: "1", unit: "tsp" },
+      { id: "rice-vinegar", amount: "1", unit: "tsp" },
+    ],
     instructions: [
       "Cook 1 cup sushi rice according to package. Season with rice vinegar, let cool.",
       "Cut 8 oz sashimi-grade ahi tuna into ½-inch cubes.",
@@ -6107,6 +6960,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["mushroom", "onion", "garlic", "butter", "flour", "vegetable-broth", "sour-cream", "pasta", "thyme"],
+    ingredientAmounts: [
+      { id: "mushroom", amount: "1.5", unit: "lbs" },
+      { id: "onion", amount: "2", unit: "tbsp" },
+      { id: "flour", amount: "2", unit: "tbsp" },
+      { id: "vegetable-broth", amount: "2", unit: "cups" },
+      { id: "thyme", amount: "1", unit: "tsp" },
+    ],
     instructions: [
       "Slice 1.5 lbs mixed mushrooms. Sauté in 2 tbsp butter over high heat until golden, about 8 minutes. Remove.",
       "Add 1 tbsp butter to pan. Sauté 1 diced onion until soft. Add 4 minced garlic cloves, cook 1 minute.",
@@ -6129,6 +6989,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 4,
     ingredients: ["beans", "onion", "garlic", "cumin", "paprika", "oats", "eggs", "bread", "salt", "oil"],
+    ingredientAmounts: [
+      { id: "beans", amount: "2", unit: "cans" },
+      { id: "cumin", amount: "1", unit: "tsp" },
+      { id: "paprika", amount: "1", unit: "tsp" },
+      { id: "eggs", amount: "1", unit: "" },
+    ],
     instructions: [
       "Mash 2 cans drained black beans, leaving some chunks for texture.",
       "Sauté ½ diced onion and 2 minced garlic cloves until soft. Let cool.",
@@ -6150,6 +7016,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 6,
     ingredients: ["eggplant", "tomato", "onion", "celery", "olives", "capers", "vinegar", "sugar-white", "pine-nuts", "olive-oil", "salt"],
+    ingredientAmounts: [
+      { id: "eggplant", amount: "2", unit: "large" },
+      { id: "celery", amount: "2", unit: "stalks" },
+      { id: "capers", amount: "2", unit: "tbsp" },
+      { id: "vinegar", amount: "2", unit: "tbsp" },
+    ],
     instructions: [
       "Cut 2 large eggplants into 1-inch cubes. Salt heavily and drain in colander 30 minutes. Pat dry.",
       "Fry eggplant in batches in ¼ inch olive oil until golden. Drain on paper towels.",
@@ -17749,6 +18621,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 4,
     ingredients: ["rice", "salt"],
+    ingredientAmounts: [
+      { id: "rice", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Rinse 2 cups rice under cold water until water runs clear.",
       "Combine rice with 2.5 cups water and a pinch of salt in a pot.",
@@ -17768,6 +18643,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "30 min",
     servings: 6,
     ingredients: ["rice", "tomato", "onion", "garlic", "cumin", "chicken-broth", "oil", "salt"],
+    ingredientAmounts: [
+      { id: "rice", amount: "1.5", unit: "cups" },
+      { id: "chicken-broth", amount: "2", unit: "cups" },
+    ],
     instructions: [
       "Toast 1.5 cups rice in oil over medium heat until golden, about 5 minutes.",
       "Add diced onion and garlic, cook 2 minutes.",
@@ -18590,6 +19469,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "4 hours",
     servings: 12,
     ingredients: ["turkey", "butter", "garlic", "sage", "thyme", "rosemary", "lemon", "onion", "celery", "chicken-broth", "salt", "pepper"],
+    ingredientAmounts: [
+      { id: "butter", amount: "1", unit: "cup" },
+      { id: "sage", amount: "1", unit: "tbsp" },
+      { id: "chicken-broth", amount: "2", unit: "cups" },
+      { id: "salt", amount: "2", unit: "tsp" },
+      { id: "pepper", amount: "1", unit: "tsp" },
+    ],
     instructions: [
       "Thaw a 12-14 lb turkey in the fridge (about 1 day per 4 lb). Remove neck and giblets and pat very dry. Let sit at room temperature 1 hour.",
       "Heat oven to 325°F. Mash 1 cup softened butter with 4 minced garlic cloves, 1 tbsp each chopped sage, thyme and rosemary, 2 tsp salt and 1 tsp pepper.",
@@ -18620,6 +19506,12 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "45 min",
     servings: 8,
     ingredients: ["green-beans", "mushroom-white", "butter", "flour", "milk", "chicken-broth", "garlic", "onion", "soy-sauce", "salt", "pepper"],
+    ingredientAmounts: [
+      { id: "green-beans", amount: "1.5", unit: "lb" },
+      { id: "butter", amount: "3", unit: "tbsp" },
+      { id: "chicken-broth", amount: "1", unit: "cup" },
+      { id: "soy-sauce", amount: "1", unit: "tsp" },
+    ],
     instructions: [
       "Heat oven to 375°F. Trim 1 1/2 lb green beans into 2-inch pieces and boil 5 minutes. Drain and plunge into ice water, then drain well.",
       "Melt 3 tbsp butter in a large skillet. Cook 8 oz sliced mushrooms and 2 minced garlic cloves until browned, about 6 minutes.",
@@ -18647,6 +19539,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "15 min",
     servings: 10,
     ingredients: ["turkey-drippings", "butter", "flour", "chicken-broth", "thyme", "salt", "pepper"],
+    ingredientAmounts: [
+      { id: "flour", amount: "0.25", unit: "cup" },
+      { id: "thyme", amount: "1", unit: "tsp" },
+    ],
     instructions: [
       "Pour the turkey pan drippings into a measuring cup and let the fat rise to the top. Spoon off 1/4 cup fat (add butter to make 1/4 cup if needed).",
       "Heat the fat in a saucepan over medium heat. Whisk in 1/4 cup flour and cook 2 minutes until light golden.",
@@ -18668,6 +19564,9 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "15 min",
     servings: 8,
     ingredients: ["cranberries", "orange-navel", "sugar-white", "cinnamon", "salt"],
+    ingredientAmounts: [
+      { id: "cinnamon", amount: "0.25", unit: "tsp" },
+    ],
     instructions: [
       "In a saucepan combine 12 oz fresh or frozen cranberries, 3/4 cup sugar, the zest of 1 orange, 1/2 cup orange juice and a pinch of salt.",
       "Bring to a boil over medium heat, then simmer, stirring, until most berries burst, 10 minutes. Add 1/4 tsp cinnamon if you like.",
@@ -18689,6 +19588,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 15 min",
     servings: 10,
     ingredients: ["sweet-potato", "butter", "brown-sugar", "eggs", "milk", "vanilla", "cinnamon", "pecans", "flour", "salt"],
+    ingredientAmounts: [
+      { id: "butter", amount: "4", unit: "tbsp" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "milk", amount: "0.5", unit: "cup" },
+      { id: "vanilla", amount: "1", unit: "tsp" },
+      { id: "cinnamon", amount: "0.5", unit: "tsp" },
+      { id: "pecans", amount: "1", unit: "cup" },
+      { id: "flour", amount: "0.333", unit: "cup" },
+      { id: "salt", amount: "0.5", unit: "tsp" },
+    ],
     instructions: [
       "Heat oven to 350°F. Peel 4 lb sweet potatoes, cut into chunks and boil until very tender, 15-20 minutes. Drain.",
       "Mash with 4 tbsp melted butter, 1/3 cup brown sugar, 2 eggs, 1/2 cup milk, 1 tsp vanilla, 1/2 tsp cinnamon and 1/2 tsp salt. Spread in a buttered 9x13 dish.",
@@ -18711,6 +19620,13 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "35 min",
     servings: 6,
     ingredients: ["brussels-sprouts", "bacon", "maple-syrup", "olive-oil", "apple-cider-vinegar", "salt", "pepper"],
+    ingredientAmounts: [
+      { id: "brussels-sprouts", amount: "2", unit: "lb" },
+      { id: "bacon", amount: "6", unit: "slices" },
+      { id: "maple-syrup", amount: "2", unit: "tbsp" },
+      { id: "olive-oil", amount: "1", unit: "tbsp" },
+      { id: "apple-cider-vinegar", amount: "1", unit: "tsp" },
+    ],
     instructions: [
       "Heat oven to 425°F. Trim and halve 2 lb Brussels sprouts.",
       "Cook 6 slices chopped bacon in a skillet until crisp. Remove bacon and save 1 tbsp of the fat.",
@@ -18733,6 +19649,16 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 15 min",
     servings: 10,
     ingredients: ["cornbread", "sausage-breakfast", "butter", "onion", "celery", "sage", "thyme", "eggs", "chicken-broth", "salt", "pepper"],
+    ingredientAmounts: [
+      { id: "cornbread", amount: "8", unit: "cups" },
+      { id: "sausage-breakfast", amount: "1", unit: "lb" },
+      { id: "onion", amount: "1.5", unit: "cups" },
+      { id: "celery", amount: "1", unit: "cup" },
+      { id: "sage", amount: "1", unit: "tbsp" },
+      { id: "thyme", amount: "2", unit: "tsp" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "chicken-broth", amount: "2.5", unit: "cups" },
+    ],
     instructions: [
       "Crumble 8 cups day-old cornbread onto a baking sheet and dry at 300°F for 20 minutes. (No cornbread? Bake a 9x13 pan from 1 1/2 cups cornmeal, 1 cup flour, 1 tbsp baking powder, 1 1/2 cups milk, 2 eggs and 1/3 cup melted butter at 400°F for 20 minutes.)",
       "Brown 1 lb breakfast sausage in a large skillet, breaking it up. Remove with a slotted spoon.",
@@ -18755,6 +19681,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "20 min",
     servings: 8,
     ingredients: ["cheese-brie", "cranberries", "pecans", "honey", "rosemary", "crackers"],
+    ingredientAmounts: [
+      { id: "cheese-brie", amount: "8", unit: "oz" },
+      { id: "pecans", amount: "0.25", unit: "cup" },
+    ],
     instructions: [
       "Heat oven to 350°F. Set an 8 oz wheel of brie on a parchment-lined baking sheet or small baking dish.",
       "Spoon 1/3 cup cranberry sauce on top (use the Fresh Cranberry Orange Sauce or canned whole-berry sauce).",
@@ -18799,6 +19729,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 15 min",
     servings: 8,
     ingredients: ["pie-crust", "pumpkin-puree", "sweetened-condensed-milk", "eggs", "cinnamon", "ginger-ground", "nutmeg", "salt"],
+    ingredientAmounts: [
+      { id: "pumpkin-puree", amount: "15", unit: "oz" },
+      { id: "sweetened-condensed-milk", amount: "14", unit: "oz" },
+      { id: "eggs", amount: "2", unit: "" },
+      { id: "cinnamon", amount: "1", unit: "tsp" },
+      { id: "ginger-ground", amount: "0.5", unit: "tsp" },
+      { id: "nutmeg", amount: "0.25", unit: "tsp" },
+      { id: "salt", amount: "0.5", unit: "tsp" },
+    ],
     instructions: [
       "Heat oven to 425°F. Fit a 9-inch pie crust into a pie dish and crimp the edges. (From scratch: cut 1/2 cup cold butter into 1 1/4 cups flour with 1/2 tsp salt, add 3-4 tbsp ice water, chill 30 minutes, then roll out.)",
       "Whisk one 15 oz can pumpkin puree, one 14 oz can sweetened condensed milk, 2 eggs, 1 tsp cinnamon, 1/2 tsp ground ginger, 1/4 tsp nutmeg and 1/2 tsp salt until smooth.",
@@ -18821,6 +19760,15 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 15 min",
     servings: 8,
     ingredients: ["pie-crust", "pecans", "brown-sugar", "maple-syrup", "butter", "eggs", "vanilla", "salt"],
+    ingredientAmounts: [
+      { id: "pecans", amount: "2", unit: "cups" },
+      { id: "brown-sugar", amount: "1", unit: "cup" },
+      { id: "maple-syrup", amount: "0.75", unit: "cup" },
+      { id: "butter", amount: "4", unit: "tbsp" },
+      { id: "eggs", amount: "3", unit: "" },
+      { id: "vanilla", amount: "1", unit: "tsp" },
+      { id: "salt", amount: "0.5", unit: "tsp" },
+    ],
     instructions: [
       "Heat oven to 350°F. Fit a 9-inch pie crust into a pie dish and crimp the edges.",
       "Whisk 1 cup brown sugar, 3/4 cup maple syrup (or light corn syrup), 4 tbsp melted butter, 3 eggs, 1 tsp vanilla and 1/2 tsp salt until smooth.",
@@ -18844,6 +19792,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "1 hour 30 min",
     servings: 8,
     ingredients: ["pie-crust", "apple", "sugar-white", "brown-sugar", "flour", "butter", "cinnamon", "lemon", "salt"],
+    ingredientAmounts: [
+      { id: "brown-sugar", amount: "0.5", unit: "cup" },
+      { id: "butter", amount: "6", unit: "tbsp" },
+    ],
     instructions: [
       "Heat oven to 375°F. Fit a 9-inch pie crust into a deep pie dish.",
       "Toss 6 peeled, thinly sliced apples with 1/2 cup sugar, 2 tbsp flour, 1 tsp cinnamon, 1 tbsp lemon juice and a pinch of salt. Pile into the crust.",
@@ -18866,6 +19818,10 @@ export const sampleRecipes: Recipe[] = [
     cookTime: "10 min",
     servings: 2,
     ingredients: ["turkey", "bread-sourdough", "cranberries", "mayonnaise", "lettuce", "cheese-brie", "leftover-stuffing", "leftover-gravy"],
+    ingredientAmounts: [
+      { id: "bread-sourdough", amount: "4", unit: "slices" },
+      { id: "mayonnaise", amount: "2", unit: "slices" },
+    ],
     instructions: [
       "Toast 4 slices sourdough bread.",
       "Spread 2 slices with mayonnaise stirred with a spoonful of leftover gravy and the other 2 with cranberry sauce.",
