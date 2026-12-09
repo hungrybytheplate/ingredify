@@ -9,7 +9,7 @@ import { lazy, Suspense } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 // Lazy load pages for code splitting
-const Index = lazy(() => import("./pages/Index"));
+import Index from "./pages/Index";
 const Auth = lazy(() => import("./pages/Auth"));
 const Install = lazy(() => import("./pages/Install"));
 const Pantry = lazy(() => import("./pages/Pantry"));
