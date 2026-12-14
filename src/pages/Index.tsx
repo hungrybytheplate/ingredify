@@ -454,11 +454,17 @@ const Index = () => {
   }, [allDrinks, drinkSearch]);
 
   // Cook mode handlers
-  const handleToggleIngredient = (id: string) => {
-    setSelectedIngredients((prev) =>
+  // Stable handlers so the memoized ingredient checkboxes skip re-rendering on each tap (INP).
+  const toggleRef = useRef(setSelectedIngredients);
+  toggleRef.current = setSelectedIngredients;
+  const pantryToggleRef = useRef(togglePantryItem);
+  pantryToggleRef.current = togglePantryItem;
+  const handleToggleIngredient = useCallback((id: string) => {
+    toggleRef.current((prev) =>
       prev.includes(id) ? prev.filter((i) => i !== id) : [...prev, id]
     );
-  };
+  }, []);
+  const handleTogglePantry = useCallback((id: string) => pantryToggleRef.current(id), []);
 
   const handleClearAll = () => {
     setSelectedIngredients([]);
@@ -925,7 +931,7 @@ const Index = () => {
                       selectedIngredients={selectedIngredients}
                       onToggle={handleToggleIngredient}
                       userPantryItems={userPantryItems}
-                      onTogglePantry={togglePantryItem}
+                      onTogglePantry={handleTogglePantry}
                       onAddCustomIngredient={handleToggleIngredient}
                     />
                   </CardContent>

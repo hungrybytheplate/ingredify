@@ -1,3 +1,4 @@
+import { memo } from "react";
 import { Checkbox } from "@/components/ui/checkbox";
 import { cn } from "@/lib/utils";
 import type { Ingredient } from "@/data/ingredients";
@@ -17,7 +18,7 @@ interface IngredientCheckboxProps {
   onTogglePantry?: (id: string) => void;
 }
 
-export function IngredientCheckbox({ 
+export const IngredientCheckbox = memo(function IngredientCheckbox({ 
   ingredient, 
   isChecked, 
   onToggle,
@@ -70,4 +71,4 @@ export function IngredientCheckbox({
       </ContextMenuContent>
     </ContextMenu>
   );
-}
+});
